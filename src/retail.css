@@ -1,0 +1,80 @@
+.leaseLead,
+.leaseCard header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.leaseLead {
+  justify-content: space-between;
+  font-size: 18px;
+}
+.leaseLead b {
+  font-size: 14px;
+  color: #176558;
+}
+.leaseCard {
+  border: 1px solid #d7d4c5;
+  margin: 10px 0;
+  border-radius: 17px;
+  overflow: hidden;
+  background: #fff;
+  --brand: #163953;
+}
+.leaseCard.gifts {
+  --brand: #822840;
+}
+.leaseCard header {
+  padding: 10px 15px;
+  background: var(--brand);
+  color: #ffdfab;
+  border-bottom: 3px solid #e9b75e;
+}
+.leaseCard header b {
+  display: block;
+  font:
+    700 21px/1.15 Fraunces,
+    serif;
+}
+.leaseCard header span {
+  font:
+    600 13px/1.4 DM,
+    sans-serif;
+  color: #fff8ef;
+}
+.leaseCard .leaseBody {
+  padding: 12px 15px;
+  color: #15374b;
+}
+.leaseCard p {
+  font-size: 14px;
+  line-height: 1.4;
+  margin: 0 0 10px;
+}
+.leaseCard button {
+  background: #ffc753;
+  color: #123348;
+  font-size: 15px;
+  min-height: 44px;
+  width: 100%;
+}
+.leaseCard button:enabled:hover {
+  background: #ffe099;
+}
+.leaseCard button.occupied {
+  opacity: 1;
+  color: #0c5c4a;
+  background: #dbefe6;
+}
+.leaseCard details {
+  border-top: 1px solid #dbe2dc;
+}
+.leaseCard summary {
+  cursor: pointer;
+  padding: 12px 0;
+  font-size: 15px;
+  font-weight: 700;
+  min-height: 44px;
+}
+.leaseCard details p {
+  color: #345563;
+}

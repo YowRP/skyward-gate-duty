@@ -1,0 +1,148 @@
+.networkBoard {
+  display: grid;
+  gap: 0.35rem;
+  margin: 12px auto;
+}
+.networkBoard h3 {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 2px 0 5px;
+  font-size: 16px;
+  gap: 0.4rem;
+}
+.networkBoard h3 small {
+  font-size: 12px;
+  font-weight: 700;
+  color: #37625f;
+}
+.networkBoard .networkLeg {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto auto;
+  gap: 10px;
+  align-items: center;
+  border-radius: 14px;
+  padding: 8px;
+  min-height: 58px;
+  color: #0a2d45;
+  background: #fff;
+  border: 1px solid #ccdcd9;
+  text-align: start;
+  font-size: 14px;
+}
+.networkLeg b {
+  background: #a3ebd2;
+  min-width: 38px;
+  border-radius: 10px;
+  padding: 9px 5px;
+  text-align: center;
+}
+.networkLeg.freight b,
+.networkView .otherFlight.freight b {
+  background: #ffd482;
+}
+.networkLeg.charter b,
+.networkView .otherFlight.charter b {
+  background: #e7d5ff;
+}
+.networkLeg small,
+.networkLeg strong {
+  display: block;
+  white-space: normal;
+  line-height: 1.25;
+}
+.networkLeg small {
+  font-size: 12px;
+  color: #426177;
+}
+.networkLeg span + span {
+  text-align: end;
+  font-variant-numeric: tabular-nums;
+}
+.networkLeg i {
+  font-size: 21px;
+  font-style: normal;
+}
+.networkLeg:hover,
+.networkLeg:focus-visible {
+  border-color: #eda327;
+  background: #fff2c7;
+}
+.networkDock {
+  position: absolute;
+  bottom: max(14px, env(safe-area-inset-bottom));
+  left: 50%;
+  transform: translateX(-50%);
+  display: grid;
+  gap: 8px;
+  justify-items: center;
+  width: min(95vw, 410px);
+  pointer-events: none;
+}
+.networkDock .cameraDock {
+  position: static;
+  transform: none;
+  display: flex;
+  gap: 8px;
+  pointer-events: auto;
+}
+.networkStrip {
+  background: #0a3049ed;
+  color: #ffedbd;
+  font-size: 14px;
+  font-weight: 800;
+  padding: 7px 12px;
+  border-radius: 14px;
+  font-variant-numeric: tabular-nums;
+}
+.networkReport {
+  color: #143449;
+  background: #e3eee8;
+  padding: 12px;
+  border-radius: 14px;
+  margin: 10px 0;
+}
+.networkReport summary {
+  font-weight: 800;
+  cursor: pointer;
+}
+.networkReport p {
+  display: flex;
+  gap: 5px;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 13px;
+  margin: 8px 0;
+}
+@media (max-width: 510px) {
+  .networkBoard .networkLeg {
+    gap: 6px;
+    font-size: 12px;
+  }
+  .networkView .otherTicket {
+    flex-wrap: wrap;
+    gap: 4px;
+  }
+  .networkView .otherFlight {
+    padding: 5px 8px;
+    gap: 6px;
+    font-size: 12px;
+  }
+  .networkView .otherFlight b {
+    font-size: 15px;
+    padding: 5px;
+  }
+  .networkStrip {
+    font-size: 12px;
+  }
+}
+@media (max-height: 480px) {
+  .networkDock {
+    gap: 3px;
+    bottom: 6px;
+  }
+  .networkStrip {
+    font-size: 11px;
+    padding: 4px 10px;
+  }
+}

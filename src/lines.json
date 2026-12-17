@@ -1,0 +1,597 @@
+{
+  "welcome": [
+    "Welcome to your first shift! Let's get these ten passengers home.",
+    "早上好，我是米娜。咱们先去柜台看看。",
+    3,
+    "Vivian",
+    1.02
+  ],
+  "boarding": [
+    "Ladies and gentlemen, we are ready to begin boarding. Please have your boarding pass ready.",
+    "各位旅客，现在开始登机。请您准备好登机牌。",
+    21,
+    "Serena",
+    0.99
+  ],
+  "seats": [
+    "My brother promised me the window this time. Can we sit together?",
+    "我哥说，这次让我坐窗边。能帮我们安排在一起吗？",
+    2,
+    "Vivian",
+    1.04
+  ],
+  "cafe": [
+    "Hi there! Can you help me with a takeaway order?",
+    "你好，能帮我打包一份点心吗？",
+    7,
+    "Serena",
+    1.02
+  ],
+  "next": [
+    "You're back! Let's check the flight before we open the gate.",
+    "回来啦？先看看这班飞机飞哪儿吧。",
+    3,
+    "Vivian",
+    1
+  ],
+  "delay": [
+    "A bit of fog on the runway. Let's keep everyone in the loop.",
+    "起雾了，赶紧跟大家说一声吧。",
+    3,
+    "Vivian",
+    1.01
+  ],
+  "update": [
+    "May I have your attention please? Our flight will be delayed by three minutes due to fog.",
+    "各位旅客，受大雾影响，本次航班将延误三分钟。感谢您的理解。",
+    21,
+    "Serena",
+    0.99
+  ],
+  "cancel": [
+    "We're sorry. Due to heavy snow, this flight has been cancelled. Please see us at the gate.",
+    "各位旅客，很抱歉。由于大雪，本次航班已取消。请到登机口柜台办理改签。",
+    21,
+    "Serena",
+    1
+  ],
+  "cover": [
+    "I've got the gate. You go ahead!",
+    "你去找人吧，这儿有我。",
+    3,
+    "Vivian",
+    0.99
+  ],
+  "window": [
+    "I get the window! Thank you!",
+    "太好了，能坐窗边了！谢谢你！",
+    2,
+    "Vivian",
+    1.07
+  ],
+  "assist": [
+    "I booked assistance to the aircraft. Could someone come with me?",
+    "我预约了登机协助，能请人陪我上飞机吗？",
+    9,
+    "Serena",
+    1
+  ],
+  "medical": [
+    "I'm feeling unwell. Could you call someone?",
+    "我有点不舒服，能帮我叫人吗？",
+    9,
+    "Serena",
+    0.98
+  ],
+  "coffee": [
+    "Perfect! I'll take this over to the gate.",
+    "谢谢！我这就送到登机口。",
+    7,
+    "Serena",
+    1.04
+  ],
+  "ready": [
+    "That's everyone. Nice work! You can close the gate now.",
+    "人都上飞机了，可以关登机口了。",
+    3,
+    "Vivian",
+    1.05
+  ],
+  "complete": [
+    "Look at that! The whole team came to see what you've built.",
+    "快看，大家都来庆祝完工了！",
+    3,
+    "Vivian",
+    1.01
+  ],
+  "power": [
+    "My phone just ran out of power. Can I get a paper boarding pass?",
+    "手机没电了，能帮我打印登机牌吗？",
+    8,
+    "Serena",
+    0.99
+  ],
+  "tag": [
+    "I'm checking this bag. Could I get a tag for it?",
+    "这箱子要托运，麻烦帮我挂个行李牌。",
+    16,
+    "Uncle_Fu",
+    1
+  ],
+  "quiet": [
+    "It's a bit loud in here. Is there somewhere quiet I can sit?",
+    "这儿有点吵，哪儿能安静地坐一会儿？",
+    9,
+    "Vivian",
+    1
+  ],
+  "guide": [
+    "I have a tight connection. Do you have a map of the next airport?",
+    "我还得转机，能给我张地图吗？",
+    18,
+    "Ryan",
+    1
+  ],
+  "thank": [
+    "Oh, thank you! That's a relief.",
+    "太好了，谢谢你！",
+    9,
+    "Vivian",
+    1.03
+  ],
+  "thanks": [
+    "That helps a lot. Thank you!",
+    "太谢谢你了，这下放心了。",
+    16,
+    "Ryan",
+    0.99
+  ],
+  "chat0": [
+    "Just enough time for one more coffee.",
+    "还有点时间，能再喝杯咖啡。",
+    18,
+    "Ryan",
+    1
+  ],
+  "page0": [
+    "Would Theo Park please return to the boarding gate? Thank you.",
+    "请西奥先生尽快返回登机口，谢谢。",
+    21,
+    "Serena",
+    0.96
+  ],
+  "chat1": [
+    "My bag is already checked in.",
+    "我的行李已经托运了。",
+    7,
+    "Vivian",
+    1
+  ],
+  "page1": [
+    "Would Ivy Lin please return to the boarding gate? Thank you.",
+    "请艾薇女士尽快返回登机口，谢谢。",
+    21,
+    "Serena",
+    0.96
+  ],
+  "chat2": [
+    "I always watch the planes from here.",
+    "我每次都来这儿看飞机。",
+    10,
+    "Serena",
+    1
+  ],
+  "page2": [
+    "Would Bea Chen please return to the boarding gate? Thank you.",
+    "请贝雅女士尽快返回登机口，谢谢。",
+    21,
+    "Serena",
+    0.96
+  ],
+  "chat3": [
+    "My family is waiting at the other end.",
+    "家人还在那头等我呢。",
+    15,
+    "Ryan",
+    1
+  ],
+  "page3": [
+    "Would Milo Cruz please return to the boarding gate? Thank you.",
+    "请米洛先生尽快返回登机口，谢谢。",
+    21,
+    "Serena",
+    0.96
+  ],
+  "chat4": [
+    "Is the flight still on time?",
+    "请问，飞机能准时起飞吗？",
+    16,
+    "Ryan",
+    1
+  ],
+  "page4": [
+    "Would Omar Ali please return to the boarding gate? Thank you.",
+    "请奥马尔先生尽快返回登机口，谢谢。",
+    21,
+    "Serena",
+    0.96
+  ],
+  "chat5": [
+    "I’m nearly done with my book.",
+    "这本书我快看完了。",
+    8,
+    "Vivian",
+    1
+  ],
+  "page5": [
+    "Would Rae Ellis please return to the boarding gate? Thank you.",
+    "请蕾女士尽快返回登机口，谢谢。",
+    21,
+    "Serena",
+    0.96
+  ],
+  "chat6": [
+    "That flamingo is a neck pillow. Really.",
+    "别笑，这只火烈鸟真是我的颈枕。",
+    25,
+    "Ryan",
+    1
+  ],
+  "page6": [
+    "Would Jules Tan please return to the boarding gate? Thank you.",
+    "请朱尔斯先生尽快返回登机口，谢谢。",
+    21,
+    "Serena",
+    0.96
+  ],
+  "chat7": [
+    "Could you let me know when we board?",
+    "开始登机了，能叫我一声吗？",
+    9,
+    "Serena",
+    1
+  ],
+  "chat8": [
+    "I promised my sister the window.",
+    "我答应妹妹，让她坐窗边。",
+    13,
+    "Ryan",
+    1
+  ],
+  "chat9": [
+    "I get the window seat this time.",
+    "这回轮到我坐窗边啦。",
+    2,
+    "Vivian",
+    1
+  ],
+  "found0": [
+    "Oh! Is my flight boarding already?",
+    "已经开始登机了吗？",
+    18,
+    "Ryan",
+    1
+  ],
+  "found1": [
+    "Oh! Is my flight boarding already?",
+    "啊？已经开始登机了？",
+    7,
+    "Vivian",
+    1
+  ],
+  "called0": [
+    "Thank you for calling. I'm on my way!",
+    "听到广播了，我这就过去！",
+    18,
+    "Ryan",
+    1
+  ],
+  "called1": [
+    "Thank you for calling. I'm on my way!",
+    "听到广播了，我这就过去！",
+    7,
+    "Vivian",
+    1
+  ],
+  "remember0": [
+    "I remember you! You found me last time.",
+    "我记得你，上回就是你找到我的！",
+    18,
+    "Ryan",
+    1
+  ],
+  "remember1": [
+    "I remember you! You found me last time.",
+    "我记得你，上回就是你找到我的！",
+    7,
+    "Vivian",
+    1
+  ],
+  "wrong0": [
+    "I'm here for the same flight. Try checking the photo again.",
+    "咱们是同一班飞机。你再看看照片？",
+    18,
+    "Ryan",
+    1
+  ],
+  "wrong1": [
+    "I'm here for the same flight. Try checking the photo again.",
+    "咱们是同一班飞机。你再看看照片？",
+    7,
+    "Vivian",
+    1
+  ],
+  "expandTip": [
+    "You earned enough to expand the gate. How about seven more seats?",
+    "点数够了，给候机区加七个座位吧？",
+    3,
+    "Vivian",
+    1
+  ],
+  "offerTip": [
+    "An airline wants to work with us! Sign for free to add a flight.",
+    "有航空公司发来邀请了！免费签约，就能接新航班。",
+    3,
+    "Vivian",
+    1
+  ],
+  "teachStaff": [
+    "Welcome aboard. Check your gate and destination on the roster. Clock in when you’re ready.",
+    "欢迎加入！先看看排班表，确认登机口和目的地。准备好了就打卡吧。",
+    3,
+    "Vivian",
+    1.02
+  ],
+  "teachOpen": [
+    "Check the flight and all ten seats. Opening the gate starts the boarding clock.",
+    "先核对航班和十个座位。开始登机，倒计时就启动了。",
+    3,
+    "Vivian",
+    1.02
+  ],
+  "teachSeat": [
+    "Match the row numbers. Which seat would keep them together and give her a window?",
+    "看看座位号。怎么安排，能让兄妹俩坐一起，还让妹妹靠窗呢？",
+    3,
+    "Vivian",
+    1.02
+  ],
+  "teachPage": [
+    "Check the photo. You can page them, or ask me to cover while you look.",
+    "先看一下照片。你可以广播找人，也可以让我代班，自己去找。",
+    3,
+    "Vivian",
+    1.02
+  ],
+  "teachClearance": [
+    "Check every name and seat before you close. The ground crew will finish up.",
+    "关门前，再核对一次姓名和座位。剩下的交给地勤。",
+    3,
+    "Vivian",
+    1.02
+  ],
+  "teachTransfer": [
+    "Add the wait and the ride. Which route will get them there in time?",
+    "把等车和坐车的时间加起来，走哪条路来得及？",
+    3,
+    "Vivian",
+    1.02
+  ],
+  "teachExpress": [
+    "One express tag. Which bag can only make it with the faster service?",
+    "只有一张加急牌。哪件行李必须加急才能赶上？",
+    3,
+    "Vivian",
+    1.02
+  ],
+  "teachRamp": [
+    "Check with ground staff. Look for confirmation that the stand is ready.",
+    "先联系地勤，等他们确认机位准备就绪。",
+    3,
+    "Vivian",
+    1.02
+  ],
+  "teachCabin": [
+    "Check with the cabin crew. They’ll tell you when it’s safe to board.",
+    "再问问乘务组，等他们确认可以登机。",
+    3,
+    "Vivian",
+    1.02
+  ],
+  "teachTech": [
+    "The scanner is down. Call a technician and check the repair status.",
+    "扫码器出故障了。请技术人员来修，再查看维修进度。",
+    3,
+    "Vivian",
+    1.02
+  ],
+  "teachFlight": [
+    "Cross-check the passenger and bag totals before signing off.",
+    "确认之前，先核对一下旅客人数和行李件数。",
+    3,
+    "Vivian",
+    1.02
+  ],
+  "teachCase": [
+    "Look for a phone number. Ask around for fresh clues before you send me to search.",
+    "先看看有没有电话号码，也可以问问周围的人，再决定派我去哪儿找。",
+    3,
+    "Vivian",
+    1.02
+  ],
+  "teachDispatch": [
+    "Compare my round trip with the time left. You’ll stay with the queue.",
+    "看看还剩多少时间，够不够我跑个来回？你得留在柜台照看队伍。",
+    3,
+    "Vivian",
+    1.02
+  ],
+  "teachHold": [
+    "One request only. A hold can help a late traveler, but it will delay everyone aboard.",
+    "只能申请一次。多等一会儿，可能帮到迟到的旅客，但机上的人也得等。",
+    3,
+    "Vivian",
+    1.02
+  ],
+  "teachBook": [
+    "Check who needs assistance and keep each family together. Hotel guests need a flight too.",
+    "留意谁需要协助，家人要一起走。住酒店的旅客也得安排后续航班。",
+    3,
+    "Vivian",
+    1.02
+  ],
+  "teachOffice": [
+    "Check your airport rating. Traveler feedback can help you decide what to improve.",
+    "看看机场评分，再听听旅客怎么说，想想下一步该改善什么。",
+    3,
+    "Vivian",
+    1.02
+  ],
+  "teachRoster": [
+    "Tap the other gate to see both flights and check who needs help.",
+    "点一下旁边的登机口，看看两个航班，哪边需要帮忙？",
+    3,
+    "Vivian",
+    1.02
+  ],
+  "teachCoordinate": [
+    "I can help their team, but while I’m away you’ll have to stay at the gate.",
+    "我能过去帮忙。不过我离开的时候，你可得守着登机口。",
+    3,
+    "Vivian",
+    1.02
+  ],
+  "teachWatchNeighbor": [
+    "You can watch their gate or walk over. Both flights keep moving.",
+    "你可以切换镜头，也可以走过去看看。两个航班都不会停。",
+    3,
+    "Vivian",
+    1.02
+  ],
+  "teachWalk": [
+    "The orange dot is you. Pick a place on the map to walk there.",
+    "橙色的点就是你。点一下地图上的地点，就能走过去。",
+    3,
+    "Vivian",
+    1.02
+  ],
+  "teachClaim": [
+    "Your promotion is automatic. Open the gift to collect your reward.",
+    "晋升已经生效了。打开礼物，就能领取机场点数。",
+    3,
+    "Vivian",
+    1.02
+  ],
+  "teachRenew": [
+    "Check the route and the terms. Renewing is up to you.",
+    "先看看航线和条款，再决定要不要续约。",
+    3,
+    "Vivian",
+    1.02
+  ],
+  "teachPour": [
+    "Match the order. Pick a drink, then stop pouring in the green zone.",
+    "先看订单，选好饮料。进度条到了绿色区域，就停下来。",
+    3,
+    "Vivian",
+    1.02
+  ],
+  "pxBoarding": [
+    "Now boarding for Singapore. Please have your boarding pass ready.",
+    "飞往新加坡的航班现在开始登机，请准备好登机牌。",
+    21,
+    "Serena",
+    1.02
+  ],
+  "pxSeats": [
+    "A family needs seats together. Can you check?",
+    "有一家人想坐在一起，帮忙看看座位吧。",
+    3,
+    "Vivian",
+    1.065
+  ],
+  "pxReader": [
+    "Scanner down at the swim team lane.",
+    "游泳队那边的扫码器坏了。",
+    16,
+    "Ryan",
+    1.065
+  ],
+  "pxChange": [
+    "New gate for eight connecting passengers.",
+    "八位旅客的转机登机口变了。",
+    3,
+    "Vivian",
+    1.075
+  ],
+  "pxLate": [
+    "Eight late transfers just arrived.",
+    "八位转机旅客刚到。",
+    16,
+    "Ryan",
+    1.065
+  ],
+  "pxOverhead": [
+    "Cabin here. The overhead bins are full.",
+    "客舱通知，机上行李架已经满了。",
+    7,
+    "Serena",
+    1.055
+  ],
+  "pxEarly": [
+    "Early boarder at the desk. Tight connection.",
+    "有人转机时间紧，想提前登机。",
+    3,
+    "Vivian",
+    1.07
+  ],
+  "pxFinal": [
+    "Final call for Singapore. Please board now.",
+    "这是飞往新加坡航班的最后一次广播，请立即登机。",
+    21,
+    "Serena",
+    1.025
+  ],
+  "pxBoardingSeoul": [
+    "Now boarding for Seoul. Please have your boarding pass ready.",
+    "飞往首尔的航班现在开始登机，请准备好登机牌。",
+    21,
+    "Serena",
+    1.02
+  ],
+  "pxFinalSeoul": [
+    "Final call for Seoul. Please board now.",
+    "这是飞往首尔航班的最后一次广播，请立即登机。",
+    21,
+    "Serena",
+    1.025
+  ],
+  "teachList": [
+    "Open the passenger list. Check who’s flying.",
+    "打开旅客名单，看看这班有哪些旅客。",
+    3,
+    "Vivian",
+    1.04
+  ],
+  "teachManager": [
+    "Match each manager’s skill to the group. You make the call.",
+    "看看每位主管的专长，再决定由谁带队。",
+    3,
+    "Vivian",
+    1.04
+  ],
+  "teachRush": [
+    "The line is growing. Compare recovery times before you send Mina.",
+    "队伍越来越长了。先比较处理时间，再决定要不要派米娜。",
+    3,
+    "Vivian",
+    1.04
+  ],
+  "pxReserve": [
+    "I can help one team. Check the queues and send me in.",
+    "我能支援一队。看看排队情况，告诉我去哪儿。",
+    3,
+    "Vivian",
+    1.055
+  ]
+}

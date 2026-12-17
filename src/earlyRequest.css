@@ -1,0 +1,65 @@
+.earlyHead {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: var(--navy);
+  font-size: 20px;
+}
+.earlyHead small,
+.earlyTags small {
+  display: block;
+  font-size: 13px;
+  margin-top: 4px;
+}
+.earlyTags,
+.earlyReport {
+  padding: 12px 14px;
+  border-radius: 12px;
+  background: #e1f2ea;
+  color: #095955;
+  font-weight: 650;
+  line-height: 1.42;
+  font-size: 15px;
+  margin: 10px 0;
+}
+.earlyTags code {
+  display: block;
+  letter-spacing: 0.06em;
+  color: #123249;
+  font-size: 14px;
+}
+.earlyReport p {
+  margin: 4px 0 0;
+  font-size: 14px;
+  font-weight: 500;
+}
+.earlyClock,
+.earlyAlert {
+  font-size: 15px;
+  font-weight: 750;
+  margin: 12px 0;
+  color: #14565d;
+}
+.earlyAlert {
+  color: #992d20;
+}
+.early .line,
+.early .primary {
+  min-height: 44px;
+  font-size: 15px;
+}
+@media (max-height: 490px) {
+  .earlyHead {
+    font-size: 17px;
+  }
+  .early .sub,
+  .earlyTags,
+  .earlyClock,
+  .earlyAlert {
+    font-size: 14px;
+    margin: 7px 0;
+  }
+  .earlyTags {
+    padding: 7px 10px;
+  }
+}

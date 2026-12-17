@@ -1,0 +1,186 @@
+.rankPath {
+  margin: 10px 0 14px;
+}
+.rankPath .runwayXP {
+  margin-bottom: 6px;
+}
+.rankCriteria {
+  display: flex;
+  gap: 5px;
+  flex-wrap: wrap;
+  margin: 6px 0;
+}
+.rankCriteria span {
+  display: inline-block;
+  font-size: 12px;
+  font-weight: 650;
+  border-radius: 6px;
+  padding: 4px 7px;
+  background: #ffebc4;
+  color: #7e4416;
+}
+.rankCriteria .qualified {
+  background: #ddf3e8;
+  color: #105d49;
+}
+.rankCriteria .qualified::before {
+  content: '✓ ';
+}
+.rankPath small {
+  display: block;
+  line-height: 1.35;
+}
+.grantQuote {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  margin: 12px 0;
+}
+.grantQuote > div {
+  background: #e1eee8;
+  padding: 10px 12px;
+  color: #24534c;
+  border-radius: 12px;
+  font-size: 13px;
+}
+.grantQuote b {
+  display: block;
+  font-size: 23px;
+  font-variant-numeric: tabular-nums;
+}
+.prize.trainingNote {
+  display: flex;
+  align-items: center;
+  border-color: #73bda9;
+  box-shadow: none;
+}
+.trainingMark {
+  flex: none;
+  display: inline-grid;
+  place-items: center;
+  border-radius: 50%;
+  width: 43px;
+  height: 43px;
+  background: #b9f7e0;
+  color: #064f46;
+}
+.trainingNote .prizeCopy b {
+  font-size: 19px;
+}
+.trainingNote .prizeCopy small {
+  color: #b9f7e0;
+}
+.promotionBadge .prizeCopy,
+.trainingNote .prizeCopy {
+  min-width: 0;
+  text-wrap: pretty;
+}
+.rankEarned,
+.reserveFlag {
+  background: #d7f2e2;
+  color: #12543f;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 10px;
+  margin: 6px 0 10px;
+  font-weight: 700;
+  font-size: 13px;
+}
+.reserveFlag {
+  background: #fff1c7;
+  color: #70400b;
+}
+.rankEarned svg {
+  flex: none;
+}
+.receipt .stats .earn {
+  position: relative;
+  animation: earningsGlow 1.25s ease-out;
+}
+.receipt .earn::before,
+.receipt .earn::after {
+  content: '';
+  position: absolute;
+  pointer-events: none;
+  right: 0;
+  top: 25%;
+  width: 9px;
+  height: 9px;
+  border: 2px solid #ffefae;
+  border-radius: 50%;
+  background: #ffb826;
+  box-shadow:
+    0 1px #af6609,
+    0 0 8px #ffb826;
+  animation: cashToWallet 0.58s ease-in 2 both;
+}
+.receipt .earn::after {
+  animation-delay: 0.19s;
+}
+@keyframes cashToWallet {
+  0% {
+    opacity: 0;
+    transform: translate(-8px, 0);
+  }
+  35% {
+    opacity: 1;
+    transform: translate(18px, -16px);
+  }
+  100% {
+    opacity: 0;
+    transform: translate(58px, 0);
+  }
+}
+@keyframes earningsGlow {
+  40% {
+    color: #fff4cd;
+    text-shadow: 0 0 12px #ffc530;
+  }
+}
+@media (max-width: 440px), (max-height: 540px) {
+  .receipt .promotionBadge,
+  .prize.trainingNote {
+    gap: 11px;
+    padding: 10px;
+  }
+  .promotionBadge .rank {
+    width: 52px;
+    height: 52px;
+  }
+  .promotionBadge .rank strong {
+    font-size: 23px;
+  }
+  .promotionBadge .prizeCopy b,
+  .trainingNote .prizeCopy b {
+    font-size: 17px;
+  }
+  .promotionBadge .prizeCopy > span,
+  .trainingNote .prizeCopy > span {
+    font-size: 12px;
+  }
+  .promotionBadge .prizeCopy small,
+  .trainingNote .prizeCopy small {
+    font-size: 10px;
+    letter-spacing: 0.035em;
+  }
+}
+@media (min-width: 680px) and (max-height: 540px) {
+  .receipt:has(.fieldLesson) > .rankEarned {
+    grid-column: 1;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .receipt .confetti,
+  .receipt .livePrize::after,
+  .receipt .earn::before,
+  .receipt .earn::after {
+    display: none;
+  }
+  .receipt .livePrize::before,
+  .receipt .livePrize .rank,
+  .receipt .stats .earn {
+    animation: none;
+  }
+}

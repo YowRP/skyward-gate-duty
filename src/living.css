@@ -1,0 +1,280 @@
+/* Secondary assignment and camera controls use the same targets on phone and PC. */
+.supportChoice,
+.supportMessage,
+.teamReport {
+  padding: 12px 14px;
+  border-radius: 14px;
+  background: #e1f0eb;
+  color: #164744;
+  font-size: 14px;
+  font-weight: 620;
+}
+.supportChoice {
+  background: #fff0c9;
+  color: #55320e;
+  border: 1px solid #ffc564;
+}
+.supportChoice > b {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+}
+.supportChoice em {
+  font-style: normal;
+  color: #99460f;
+  font-variant-numeric: tabular-nums;
+}
+.supportChoice p {
+  font-weight: 510;
+  margin: 4px 0 10px;
+  line-height: 1.35;
+}
+.supportChoice > div {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 7px;
+}
+.supportChoice button {
+  font-size: 14px;
+  min-height: 44px;
+  background: #11364b;
+  color: #fff8e3;
+  border-radius: 10px;
+}
+.supportChoice button:hover {
+  background: #0b6c63;
+}
+.teamReport {
+  margin: 9px 0;
+}
+.teamReport small {
+  color: #04785b;
+  display: block;
+  padding-top: 5px;
+}
+.otherTicket,
+.cameraDock {
+  position: absolute;
+  display: flex;
+  gap: 9px;
+  align-items: center;
+}
+.otherTicket {
+  top: max(var(--pad), env(safe-area-inset-top));
+  left: max(var(--pad), env(safe-area-inset-left));
+  right: max(var(--pad), env(safe-area-inset-right));
+}
+.otherTicket .icon {
+  margin-left: auto;
+}
+.otherFlight,
+.myTimer {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  background: #071f37ee;
+  padding: 7px 13px 7px 7px;
+  border-radius: 17px;
+}
+.otherFlight b {
+  display: grid;
+  place-items: center;
+  background: #9cead5;
+  color: #0a313b;
+  border-radius: 11px;
+  padding: 8px;
+  font-size: 20px;
+}
+.otherFlight strong,
+.otherFlight small {
+  display: block;
+  text-align: left;
+}
+.otherFlight small {
+  font-size: 11px;
+  color: #bbe7e4;
+}
+.otherFlight em {
+  font-style: normal;
+  color: #a0f1d3;
+  font-size: 15px;
+}
+.myTimer {
+  padding: 10px 13px;
+  gap: 6px;
+  font-variant-numeric: tabular-nums;
+}
+.myTimer b {
+  color: #ffdc7d;
+}
+.myTimer.urgent {
+  background: #a1331e;
+}
+.cameraDock {
+  bottom: max(21px, env(safe-area-inset-bottom));
+  left: 50%;
+  transform: translateX(-50%);
+  white-space: nowrap;
+}
+.cameraDock button {
+  min-height: 46px;
+}
+.rosterChip .tapCue {
+  width: 17px;
+  height: 19px;
+}
+.rosterActions .tapCue {
+  width: 18px;
+  height: 20px;
+}
+#hud:has(.tryLesson [data-go='skipTip:roster']) .intro {
+  display: none;
+}
+@media (max-width: 560px) {
+  .otherFlight {
+    gap: 6px;
+    padding: 6px;
+    font-size: 14px;
+  }
+  .otherFlight b {
+    font-size: 15px;
+    padding: 6px;
+  }
+  .otherFlight em {
+    font-size: 13px;
+  }
+  .otherTicket {
+    gap: 4px;
+  }
+  .myTimer {
+    padding: 9px;
+    gap: 4px;
+    font-size: 14px;
+  }
+  .supportChoice {
+    padding: 9px 10px;
+    font-size: 13px;
+  }
+}
+@media (max-height: 560px) and (orientation: landscape) {
+  .brand {
+    margin-bottom: 4vh;
+  }
+  .cover {
+    top: 51%;
+  }
+  .cameraDock {
+    bottom: 12px;
+  }
+  .cameraDock button {
+    min-height: 41px;
+  }
+}
+
+/* Keep the cue next to its target and give both staffing options equal room. */
+#hud .tryLesson.inWorld:has([data-go='skipTip:roster']) {
+  top: calc(max(var(--pad), env(safe-area-inset-top)) + 126px);
+  left: max(var(--pad), env(safe-area-inset-left));
+  right: auto;
+  width: min(265px, 82vw);
+}
+.roster .tryLesson {
+  margin: 0;
+  padding: 6px 9px;
+}
+.roster .rosterCard {
+  gap: 4px;
+  padding: 10px 12px;
+}
+.roster .supportChoice {
+  padding: 10px 12px;
+}
+.roster .rosterHeading h2 {
+  margin: 0;
+}
+@media (max-width: 600px), (max-height: 560px) {
+  #hud .tryLesson.inWorld:has([data-go='skipTip:roster']) {
+    top: calc(max(var(--pad), env(safe-area-inset-top)) + 102px);
+    width: min(212px, 75vw);
+    font-size: 12px;
+    padding: 5px 8px;
+  }
+  #hud:has(.rosterChip) + #sheet + #notices {
+    left: auto;
+    right: var(--pad);
+  }
+}
+@media (min-width: 601px) and (max-height: 585px) {
+  .panel.roster {
+    width: min(635px, 82vw);
+  }
+  .roster .panelbar {
+    min-height: 37px;
+    padding: 2px 10px 2px 15px;
+  }
+  .roster .scroll {
+    padding: 8px 12px;
+  }
+  .rosterBoard {
+    grid-template-columns: 1fr 1fr;
+    gap: 7px;
+  }
+  .rosterBoard > :not(.rosterCard) {
+    grid-column: 1/-1;
+  }
+  .rosterBoard .rosterHeading {
+    display: none;
+  }
+  .rosterBoard .rosterCard {
+    padding: 7px 10px;
+    gap: 3px;
+  }
+  .rosterBoard .rosterCaption,
+  .rosterBoard .rosterDetails {
+    font-size: 11px;
+  }
+  .rosterRoute strong,
+  .rosterRoute time {
+    font-size: 15px;
+  }
+  .rosterRoute > b {
+    font-size: 15px;
+    width: 32px;
+  }
+  .rosterRoute span {
+    font-size: 10px;
+  }
+  .roster .supportChoice {
+    font-size: 13px;
+    padding: 7px 10px;
+  }
+  .roster .supportChoice p {
+    margin: 2px 0 6px;
+  }
+  .roster .supportChoice button,
+  .roster .rosterActions button {
+    min-height: 40px;
+  }
+  .roster .tryLesson {
+    font-size: 12px;
+    padding: 1px 10px;
+  }
+}
+
+@media (max-width: 420px) {
+  .cameraDock {
+    gap: 5px;
+  }
+  .cameraDock .camButton {
+    padding-inline: 7px;
+  }
+  .cameraDock .walkOut svg {
+    display: none;
+  }
+  .otherTicket .otherFlight small {
+    font-size: 10px;
+  }
+  .otherTicket .icon {
+    min-width: 40px;
+  }
+}

@@ -1,0 +1,396 @@
+/* Collectible finishes affect the staff device only. Terminal signage and
+   uniforms keep their colors. Samples use the same material as the headers. */
+html[data-souvenir='cedar'],
+.swatch-cedar {
+  --device-surface:
+    repeating-linear-gradient(92deg, transparent 0 12px, #4216204a 13px 14px, transparent 15px 25px),
+    linear-gradient(115deg, #522c33, #934321);
+  --device-trim: #ffe091;
+}
+html[data-souvenir='peak'],
+.swatch-peak {
+  --device-surface:
+    linear-gradient(142deg, transparent 75%, #18967f 75.4%),
+    linear-gradient(45deg, transparent 70%, #13665d 70.4%), linear-gradient(112deg, #063637, #025d53);
+  --device-trim: #bef6d4;
+}
+html[data-souvenir='dusk'],
+.swatch-dusk {
+  --device-surface:
+    radial-gradient(circle at 76% 40%, #ffe8af 0 4%, transparent 4.8%),
+    linear-gradient(140deg, #302758 20%, #654081 67%, #ae4873);
+  --device-trim: #ffccd8;
+}
+html:is([data-souvenir='cedar'], [data-souvenir='peak'], [data-souvenir='dusk'])
+  .panel:is(.album, .rewards, .help, .mentor, .office, .tasks, .desk, .map, .roster, .ops, .staff)
+  .panelbar {
+  background: var(--device-surface);
+  color: #fffaf0;
+  border-bottom: 3px solid var(--device-trim);
+}
+.panel.album {
+  width: min(488px, 100%);
+}
+.memoryBook {
+  color: #0a2943;
+  font-size: 14px;
+}
+.memoryBook h3 {
+  font-size: 17px;
+  margin: 17px 0 9px;
+}
+.memoryBook button {
+  line-height: 1.25;
+  font-size: 14px;
+  min-height: 44px;
+}
+.memoryBook header,
+.memoryRoute,
+.memoryStats,
+.memoryPeople > div,
+.bookReveal {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+.memoryBook header {
+  border-radius: 16px 16px 0 0;
+  padding: 14px 16px;
+  color: #fff7de;
+  background: var(--device-surface, linear-gradient(132deg, #082842, #0f5a66));
+}
+.memoryBook header strong,
+.memoryBook header small,
+.memoryRoute b,
+.memoryRoute small {
+  display: block;
+  overflow-wrap: anywhere;
+}
+.memoryBook header strong {
+  font-size: 21px;
+}
+.memoryBook header b {
+  flex: none;
+  font-size: 14px;
+  color: #fff1b8;
+}
+.memoryBook header small,
+.memoryRoute small {
+  color: #ffe7b9;
+  letter-spacing: 0.05em;
+  font-size: 11px;
+  font-weight: 750;
+  text-transform: uppercase;
+  margin: 0 0 3px;
+}
+.bookStats {
+  background: #14374a;
+  color: #ecf4fb;
+  padding: 7px 16px;
+  border-radius: 0 0 16px 16px;
+  font-size: 13px;
+}
+.bookGoals {
+  background: #e5f0ec;
+  color: #10443c;
+  padding: 10px 12px;
+  border-radius: 13px;
+  margin: 11px 0;
+  font-size: 13px;
+}
+.bookGoals > div {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  gap: 8px;
+}
+.bookGoals > div + div {
+  margin-top: 7px;
+  border-top: 1px solid #184a4425;
+  padding-top: 8px;
+}
+.bookGoals strong {
+  text-align: right;
+  color: #006958;
+}
+.bookGoals progress {
+  display: block;
+  width: 100%;
+  height: 7px;
+  accent-color: #097965;
+  margin-top: 7px;
+}
+.memoryBook .lessonNote button {
+  font-size: 12px;
+}
+.bookClaims .bookOpen,
+.bookReveal {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  width: 100%;
+  padding: 9px 12px;
+  background: linear-gradient(100deg, #ffd86b, #ffbc40);
+  border: 1px solid #e7a829;
+  color: #132c44;
+  border-radius: 13px;
+  margin: 6px 0;
+}
+.bookOpen:hover {
+  filter: brightness(1.04);
+}
+.bookOpen .tapCue {
+  height: 24px;
+  width: 21px;
+  pointer-events: none;
+}
+.memoryBook .bookReveal {
+  min-height: 46px;
+  background: #00645d;
+  color: #fffce6;
+  font-weight: 750;
+  font-size: 16px;
+  border-color: #09675f;
+}
+.bookReveal svg {
+  color: #ffdc79;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .bookReveal {
+    animation: skywardClaim 0.4s cubic-bezier(0.16, 0.89, 0.43, 1.32) both;
+  }
+  .bookReveal svg {
+    animation: skywardUnwrap 0.72s ease-out both;
+  }
+  @keyframes skywardClaim {
+    from {
+      opacity: 0.25;
+      transform: translateY(5px) scale(0.94);
+    }
+    to {
+      opacity: 1;
+      transform: none;
+    }
+  }
+  @keyframes skywardUnwrap {
+    0% {
+      transform: translateY(3px) scale(0.7);
+    }
+    37% {
+      transform: translateY(-6px) scale(1.35) rotate(-16deg);
+    }
+    72% {
+      transform: translateY(1px) rotate(10deg);
+    }
+    100% {
+      transform: none;
+    }
+  }
+}
+.bookChoice {
+  padding: 12px;
+  border-radius: 15px;
+  background: #f7eacb;
+  margin-block: 9px;
+}
+.bookSkins {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(76px, 1fr));
+  gap: 6px;
+  margin-top: 8px;
+}
+.bookSkins :is(button, span) {
+  background: #fffaf1;
+  flex-direction: column;
+  padding: 4px 4px 7px;
+  align-items: stretch;
+  gap: 6px;
+  font-weight: 750;
+  color: #13334c;
+  border-radius: 10px;
+  font-size: 12px;
+  box-shadow: inset 0 0 0 1px #d8c7ab;
+  text-align: center;
+  line-height: 1.16;
+  display: flex;
+}
+.bookSkins i {
+  display: block;
+  height: 38px;
+  border-radius: 7px;
+  background: var(--device-surface);
+  border-bottom: 4px solid var(--device-trim);
+}
+.swatch-base {
+  --device-surface: #082640;
+  --device-trim: #ffc653;
+}
+.bookSkins button:hover {
+  outline: 2px solid #de9d1c;
+}
+.bookSkins span {
+  box-shadow: inset 0 0 0 2px #006257;
+}
+.memoryBook summary {
+  color: #115b53;
+  cursor: pointer;
+  font-weight: 700;
+  padding: 12px 0;
+  min-height: 44px;
+}
+.bookCloset {
+  border-bottom: 1px solid #c7d6cc;
+}
+.bookCloset[open] {
+  padding-bottom: 9px;
+}
+.memoryGrid {
+  display: grid;
+  gap: 12px;
+  align-items: start;
+  margin-bottom: 10px;
+}
+.flightMemory {
+  border: 1px solid #c6d9d3;
+  border-radius: 15px;
+  background: #fffdf7;
+  color: #102f43;
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: start;
+  box-shadow: 0 3px 0 #0d34330a;
+  overflow: hidden;
+}
+.memoryRoute,
+.memoryStats,
+.memoryBadges {
+  grid-column: 1/-1;
+}
+.memoryRoute {
+  padding: 10px 14px;
+  background: linear-gradient(145deg, transparent 71%, #ffffff13 71.4% 77%, transparent 77.4%), #103951;
+  color: #fffcec;
+}
+.memoryRoute b {
+  font-size: 18px;
+}
+.memoryRoute strong {
+  display: grid;
+  place-items: center;
+  flex: none;
+  border: 1.5px solid #ffdc80;
+  color: #ffdc80;
+  border-radius: 50%;
+  width: 37px;
+  aspect-ratio: 1;
+  transform: rotate(9deg);
+  font-size: 21px;
+}
+.memoryStats {
+  font-variant-numeric: tabular-nums;
+  font-size: 13px;
+  padding: 10px 13px;
+}
+.memoryStats span:last-child {
+  color: #855000;
+  font-weight: 750;
+}
+.memoryBadges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  padding: 0 12px 10px;
+}
+.memoryBadges span {
+  padding: 3px 7px;
+  border-radius: 5px;
+  font-size: 12px;
+  font-weight: 700;
+  color: #0a5a51;
+  background: #dff3e8;
+}
+.flightMemory details {
+  grid-column: 1/-1;
+  grid-row: 10;
+  border-top: 1px dashed #b6cec6;
+}
+.flightMemory summary {
+  padding: 13px 8px 12px 13px;
+  max-width: calc(100% - 108px);
+  font-size: 13px;
+}
+.flightMemory .memoryPlay {
+  grid-row: 10;
+  grid-column: 2;
+  margin-right: 7px;
+  padding: 7px;
+  font-size: 13px;
+  color: #106057;
+}
+.memoryPlay:hover {
+  background: #e2f4e9;
+}
+.memoryPeople {
+  margin: 0 12px;
+}
+.memoryPeople > div {
+  border-top: 1px solid #ddede6;
+  font-size: 12px;
+  padding: 7px 0;
+  gap: 4px;
+}
+.memoryPeople em {
+  font-size: 10px;
+  color: #126356;
+  font-style: normal;
+}
+.memoryPeople span {
+  text-align: right;
+  color: #375569;
+}
+.flightMemory p {
+  font-size: 12px;
+  margin: 6px 12px 11px;
+}
+@media (min-width: 725px) and (max-height: 540px) {
+  .center .panel.album {
+    width: min(720px, 95vw);
+  }
+  .memoryGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .memoryBook header {
+    padding-block: 9px;
+  }
+  .memoryBook header strong {
+    font-size: 18px;
+  }
+  .bookGoals {
+    margin-block: 7px;
+  }
+  .bookGoals > div + div {
+    padding-top: 5px;
+    margin-top: 4px;
+  }
+}
+@media (max-width: 365px) {
+  .memoryBook header {
+    padding: 10px;
+  }
+  .memoryBook header strong {
+    font-size: 18px;
+  }
+  .memoryStats {
+    padding: 8px 9px;
+    font-size: 12px;
+    gap: 4px;
+  }
+  .flightMemory summary {
+    max-width: calc(100% - 78px);
+  }
+  .bookChoice {
+    padding: 8px;
+  }
+}

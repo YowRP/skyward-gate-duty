@@ -1,0 +1,419 @@
+.laneRetry .retryPass {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: 8px 0;
+  padding: 9px 14px;
+  background: #fffaf0;
+  border-left: 5px solid #cd482e;
+  border-radius: 9px;
+  color: #123348;
+}
+.laneRetry .retryPass b:last-child {
+  padding-left: 10px;
+  border-left: 2px dashed #d0c9b7;
+}
+.laneRetry small {
+  display: block;
+  margin: 6px 0;
+}
+.laneRetry small time {
+  font-weight: 800;
+}
+.radioCard.familyResult,
+.radioCard.readerResult {
+  margin: 8px 0;
+  padding: 9px 12px;
+}
+.familyResult[data-seating='mei'] {
+  border-left: 4px solid #0b9369;
+}
+.familyResult[data-seating='lio'] {
+  border-left: 4px solid #e49c20;
+}
+.familyResult[data-seating='apart'] {
+  border-left: 4px solid #bd4437;
+}
+.entryFlag,
+.entryTools,
+.entryWalk.guide {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  pointer-events: auto;
+}
+.entryTools {
+  right: var(--pad);
+  top: var(--pad);
+}
+.entryFlag {
+  left: var(--pad);
+  top: var(--pad);
+  background: #082640e8;
+  color: #ffdf85;
+  border: 1px solid #ffcf6c82;
+  font-size: 14px;
+  font-weight: 750;
+  padding: 12px 14px;
+  border-radius: 16px;
+}
+.entryWalk.guide {
+  bottom: calc(var(--pad) + 6px);
+  left: 50%;
+  transform: translateX(-50%);
+  width: min(390px, 92vw);
+  flex-direction: column;
+  right: auto;
+}
+.entryWalk.guide > .lessonDismiss {
+  display: none;
+}
+.entryWalk .quickStaff {
+  color: #fff5db;
+  font-size: 13px;
+  font-weight: 700;
+  background: #0e2b40ea;
+  border: 1px solid #ffcd727a;
+  border-radius: 14px;
+  min-height: 39px;
+  padding: 0 18px;
+}
+.entryWalk .cta small {
+  text-transform: none;
+  letter-spacing: 0;
+}
+.entryWalk.guide .cta {
+  width: 100%;
+  text-align: left;
+  min-height: 66px;
+}
+.entryTools > .icon {
+  background: #082640ed;
+  color: white;
+}
+.crewWait {
+  position: relative;
+  text-align: center;
+  padding: 12px;
+  margin: 8px 0;
+  color: #194448;
+  background: #e1eee7;
+  border-radius: 10px;
+  overflow: hidden;
+  font-weight: 650;
+  font-size: 14px;
+}
+.crewWait::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 30%;
+  height: 3px;
+  background: #248d72;
+  animation: crewPulse 1.2s ease-in-out infinite;
+}
+@keyframes crewPulse {
+  from {
+    transform: translateX(-100%);
+  }
+  to {
+    transform: translateX(355%);
+  }
+}
+.demoTime {
+  color: #ffdf8e;
+  line-height: 1.14;
+  letter-spacing: 0;
+  font-size: 11px;
+  text-transform: none;
+  max-width: 63px;
+}
+.panel.atConsole {
+  border: 5px solid #13334a;
+  box-shadow:
+    0 2px 1px #eab959,
+    0 10px 45px #05253d7a;
+}
+.panel.atConsole .panelbar {
+  background: #13334a;
+}
+.panel.atConsole .panelbar::before {
+  content: '';
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #45e1aa;
+  box-shadow: 0 0 6px #42daa8;
+}
+.panel:is(.help, .mentor, .drill) {
+  border: 6px solid #12354a;
+  box-shadow:
+    0 0 0 2px #78939d,
+    0 12px 28px #05172a66;
+}
+.panel:is(.help, .mentor, .drill) .panelbar {
+  background: #12354a;
+}
+.pocket {
+  background: #12354a;
+  color: #fffaed;
+  border-radius: 14px;
+  padding: 12px 15px;
+  margin-bottom: 14px;
+}
+.pocket > header,
+.pocket > div,
+.pocketList > div,
+.pocketAction {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  font-weight: 620;
+}
+.pocket > header {
+  padding-bottom: 10px;
+  border-bottom: 1px solid #ffffff30;
+  font-family: inherit;
+  color: #ffe7b0;
+}
+.pocket > header b {
+  margin-left: auto;
+  font-variant-numeric: tabular-nums;
+}
+.pocket > div,
+.pocketList > div {
+  padding: 9px 0;
+  justify-content: space-between;
+}
+.pocketList summary {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  cursor: pointer;
+  background: #2b5667;
+  border-radius: 10px;
+  padding: 8px 11px;
+  font-size: 14px;
+  min-height: 42px;
+}
+.pocketList summary::before {
+  content: '+';
+  font-size: 19px;
+  color: #ffe2a1;
+}
+.pocketList[open] summary::before {
+  content: '−';
+}
+.pocketList summary .tapCue {
+  margin-left: auto;
+  width: 20px;
+}
+.pocketList > div {
+  border-bottom: 1px solid #ffffff24;
+}
+.pocketList > div span {
+  color: #aee7d8;
+}
+.pocket p {
+  font-size: 14px;
+  line-height: 1.3;
+  margin: 12px 0;
+  color: #fff9e7;
+}
+.pocketAction {
+  width: 100%;
+  justify-content: space-between;
+  background: #ffd068;
+  color: #102c41;
+  border-radius: 10px;
+  min-height: 43px;
+  padding: 8px 14px;
+  font-weight: 780;
+}
+.tryIt > strong,
+.tryIt > p {
+  display: block;
+  border-radius: 10px;
+  padding: 14px;
+  line-height: 1.34;
+}
+.tryIt > strong {
+  background: #12354a;
+  color: white;
+}
+.tryIt > p {
+  background: #e1eee7;
+  color: #15493f;
+}
+.tryIt .line .tapCue {
+  width: 22px;
+  height: 26px;
+}
+.minaHelp {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 36px;
+  font-size: 12px;
+  padding: 4px 9px;
+  background: #ffdc78;
+  color: #0f2e44;
+  font-weight: 800;
+  pointer-events: auto;
+  border-radius: 14px;
+}
+#hud > .minaHelp {
+  position: absolute;
+  left: var(--pad);
+  top: 27%;
+  height: 42px;
+  z-index: 9;
+}
+.panelbar:has(.minaHelp) {
+  gap: 6px;
+  padding: 6px 10px;
+  letter-spacing: 0;
+}
+.panelbar:has(.minaHelp) .wings {
+  display: none;
+}
+.panelbar .minaHelp {
+  margin-left: 4px;
+  order: 1;
+}
+@media (max-width: 520px) {
+  .entryFlag {
+    font-size: 12px;
+    padding: 11px 10px;
+  }
+  .entryTools {
+    gap: 6px;
+  }
+  .demoTime {
+    font-size: 10px;
+    max-width: 48px;
+  }
+  .atConsole .panelbar {
+    min-height: 42px;
+    padding: 5px 10px;
+  }
+}
+@media (max-height: 480px) {
+  .entryWalk.guide {
+    width: min(395px, 77vw);
+    bottom: 12px;
+    flex-direction: row;
+  }
+  .entryWalk .quickStaff {
+    padding: 4px 8px;
+    min-width: 74px;
+  }
+  .panel.atConsole .panelbar {
+    min-height: 36px;
+    padding: 3px 12px;
+  }
+  .panel.atConsole .scroll {
+    padding: 9px 15px 18px;
+  }
+  .atConsole .dispatch {
+    padding: 6px 9px;
+    margin: 4px 0;
+  }
+  .atConsole .dispatch .line {
+    min-height: 40px;
+    margin: 5px 0;
+  }
+  .atConsole .shiftFlags {
+    margin: 0;
+  }
+  .panel.atConsole:has(.lessonRoster) .flightline {
+    display: none;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .crewWait::after {
+    width: 100%;
+    animation: none;
+  }
+}
+#hud.introductory :is(.dock.right, .dock [data-go='tasks'], .rampTools, .times + .intro),
+#hud.introductory .dock [data-go='map'] {
+  display: none;
+}
+#hud.introductory .dock [data-go='help'] {
+  box-shadow: 0 1px 0 #f2ae3b;
+  color: #ffd271;
+}
+@media (max-aspect-ratio: 19/20) and (min-height: 610px) {
+  .veil:has(.withMina) {
+    align-items: flex-end;
+  }
+  .veil:not(.center) .panel.withMina {
+    max-height: 65dvh;
+  }
+  .veil .withMina .scroll {
+    padding-top: 9px;
+  }
+  .veil .withMina .flightline {
+    margin-bottom: 6px;
+  }
+}
+
+/* Keep feedback off the working side of the counter and the transfer timer. */
+body:has(.veil:not(.center)) .intro.transient {
+  top: auto;
+  left: max(var(--pad), env(safe-area-inset-left));
+  right: auto;
+  bottom: max(var(--pad), env(safe-area-inset-bottom));
+}
+@media (max-width: 700px) and (min-height: 441px) {
+  body:has(.veil:not(.center)) .intro.transient {
+    top: calc(env(safe-area-inset-top) + 8px);
+    right: 8px;
+    left: auto;
+    bottom: auto;
+    min-width: 0;
+    width: 32vw;
+    padding: 3px 9px;
+    border-radius: 12px;
+  }
+  .transient .bars > div {
+    margin: 4px 0;
+  }
+}
+.laneResume {
+  margin-top: 6px;
+  font-size: 14px;
+  font-weight: 650;
+  color: #095641;
+}
+.laneResume time {
+  font-variant-numeric: tabular-nums;
+}
+
+/* The first contract is optional. Both paths should fit in a single glance. */
+.firstChoice {
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  gap: 6px;
+  margin: 7px 0 9px;
+}
+.firstChoice button {
+  min-height: 46px;
+  padding: 5px;
+  border-radius: 11px;
+  font-size: 14px;
+  font-weight: 800;
+  color: #082640;
+}
+.firstChoice .shiftChoice {
+  background: #ffcb4d;
+  box-shadow: 0 3px #b87316;
+}
+.firstChoice .offerChoice {
+  background: #fff7e8;
+  box-shadow: 0 3px #bfbaab;
+}

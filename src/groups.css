@@ -1,0 +1,556 @@
+.teamPanel,
+.teamBox {
+  color: #19394b;
+  text-align: left;
+  font-size: 14px;
+  line-height: 1.42;
+}
+.teamIntro,
+.groupHeading,
+.teamRecord {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+}
+.teamIntro,
+.groupHeading {
+  font-size: 17px;
+  font-weight: 750;
+}
+.teamIntro span {
+  font-size: 14px;
+  color: #37626d;
+}
+.teamBox,
+.teamLesson {
+  background: #f0f7f3;
+  border-radius: 14px;
+  padding: 11px 13px;
+  margin: 9px 0;
+}
+.teamLesson {
+  background: #ffedc0;
+}
+.teamBox {
+  --team: #076657;
+  border: 1px solid #b2d5c6;
+}
+.teamBox.team1 {
+  --team: #713c65;
+  background: #faf0f6;
+  border-color: #e2cbda;
+}
+.groupHeading,
+.teamBox summary {
+  color: var(--team);
+}
+.groupTrack {
+  display: flex;
+  gap: 4px;
+  margin: 6px 0;
+}
+.groupTrack i {
+  flex: 1;
+  height: 5px;
+  background: #152d441a;
+  border-radius: 4px;
+}
+.groupTrack .approach,
+.groupTrack .scan,
+.groupTrack .passing {
+  background: #e4a23c;
+}
+.groupTrack .aboard {
+  background: var(--team);
+}
+.teamBox small {
+  font:
+    500 13px/1.35 DM,
+    sans-serif;
+  letter-spacing: 0;
+  text-transform: none;
+  color: #415568;
+}
+.teamBox strong {
+  display: block;
+  font-size: 13px;
+  margin-top: 6px;
+}
+.teamPanel p,
+.teamBox p {
+  font-size: 13px;
+  margin: 6px 0;
+}
+.teamChoice {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 7px;
+  margin-top: 7px;
+}
+.teamChoice button,
+.teamLesson button,
+.teamHelp button {
+  border-radius: 10px;
+  line-height: 1.25;
+  font-size: 13px;
+  min-height: 44px;
+  padding: 7px;
+  background: #fff;
+  color: #16384d;
+  border: 1px solid #24435933;
+}
+.teamChoice button:enabled:hover {
+  background: #ffe3a1;
+}
+.teamChoice button.isChosen {
+  background: var(--team);
+  color: white;
+  opacity: 1;
+}
+.teamHelp {
+  text-align: right;
+  margin-top: 4px;
+}
+.teamHelp button,
+.teamLesson button {
+  min-height: 38px;
+  padding: 6px 14px;
+}
+.teamSupport {
+  border-top: 1px solid #0c58432a;
+  margin-top: 10px;
+}
+.teamBox summary {
+  cursor: pointer;
+  font-weight: 750;
+  min-height: 26px;
+}
+.teamRecord {
+  border-top: 1px solid #27395718;
+  padding: 7px 0;
+  font-size: 13px;
+}
+.teamChoice.teamCue {
+  border-radius: 11px;
+  outline: 3px solid #f7af31;
+  outline-offset: 2px;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .teamChoice.teamCue {
+    animation: teamPulse 1.7s ease-in-out infinite;
+  }
+  @keyframes teamPulse {
+    0%,
+    100% {
+      outline-color: #f2a52c;
+      outline-offset: 1px;
+    }
+    50% {
+      outline-color: #ffbd42a6;
+      outline-offset: 4px;
+    }
+  }
+}
+
+/* Pacifica. The action changes in place above a stable list of live teams. */
+.pxDesk,
+.pxReport {
+  color: var(--navy);
+  font:
+    500 14px/1.32 DM,
+    'PingFang SC',
+    sans-serif;
+  text-align: left;
+  font-variant-numeric: tabular-nums;
+}
+.pxTeam0 {
+  --px: #147966;
+}
+.pxTeam1 {
+  --px: #94436b;
+}
+.pxTeam2 {
+  --px: #245eaa;
+}
+.pxTeam3 {
+  --px: #945826;
+}
+.pxTeam4 {
+  --px: #685593;
+}
+.pxStats,
+.pxLabel,
+.pxRepair,
+.pxKey,
+.pxTip {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.pxStats {
+  flex-wrap: wrap;
+  justify-content: space-between;
+  font-size: 17px;
+  margin-bottom: 6px;
+}
+.pxStats .pxDirect {
+  font-weight: 680;
+  font-size: 13px;
+  color: #285672;
+}
+.pxTip,
+.pxRepair {
+  color: #62410b;
+  padding: 6px 10px;
+  background: #ffedbe;
+  border-radius: 11px;
+  font-weight: 600;
+  font-size: 13px;
+  margin-bottom: 7px;
+  justify-content: space-between;
+}
+.pxTip button,
+.pxTipLink,
+.pxBack {
+  font-size: 13px;
+  min-height: 39px;
+  padding: 5px 9px;
+  border: 1px solid #bfa669;
+  border-radius: 9px;
+}
+.pxTip button {
+  flex-shrink: 0;
+}
+.pxTipLink,
+.pxBack {
+  background: #e0f1ef;
+  color: #0d564d;
+  border-color: #badad5;
+}
+.pxBack {
+  margin: 5px 0 8px;
+}
+.pxAction {
+  border-radius: 13px;
+  background: #0c304c;
+  color: #fffaf0;
+  padding: 10px;
+  margin-bottom: 6px;
+}
+.pxAction.pxFault {
+  background: #6d2e1e;
+}
+.pxLabel {
+  font-size: 16px;
+}
+.pxLabel > span:last-child {
+  font-size: 13px;
+  font-weight: 700;
+  margin-left: auto;
+  text-align: right;
+}
+.pxBadge {
+  display: grid;
+  width: 29px;
+  height: 29px;
+  justify-self: start;
+  place-content: center;
+  background: var(--px);
+  border-radius: 8px;
+  color: white;
+  font-size: 17px;
+  font-weight: 800;
+}
+.pxAction .pxBadge {
+  border: 1px solid #ffffffb0;
+}
+.pxAction p,
+.pxReport p {
+  font-size: 13px;
+  line-height: 1.32;
+  margin: 6px 0 8px;
+}
+.pxManagers,
+.pxPair {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 6px;
+}
+.pxPair,
+.pxManagers:has(button:nth-child(4):last-child),
+.pxManagers:has(button:nth-child(2):last-child) {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.pxManagers:has(button:only-child) {
+  grid-template-columns: 1fr;
+}
+.pxManagers:has(button:nth-child(5)) {
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+}
+.pxManagers:has(button:nth-child(5)) button {
+  grid-column: span 2;
+}
+.pxManagers:has(button:nth-child(5)) button:nth-child(n + 4) {
+  grid-column: span 3;
+}
+.pxPair button,
+.pxManagers button {
+  flex-direction: column;
+  gap: 2px;
+  min-height: 47px;
+  padding: 6px 2px;
+  border-radius: 9px;
+  color: #142c40;
+  background: #fffdf4;
+  box-shadow: inset 0 -2px #dee5e6;
+}
+.pxPair button:hover,
+.pxManagers button:hover {
+  background: #ffdc7d;
+}
+.pxPair button span,
+.pxManagers button span {
+  color: #2b5266;
+  font-size: 12px;
+  font-weight: 575;
+}
+.pxRepair {
+  margin-top: 6px;
+}
+.pxKey {
+  margin: 10px 0 5px;
+  justify-content: space-between;
+  font-weight: 650;
+  font-size: 12px;
+  color: #425666;
+}
+.pxKey span::before {
+  content: '';
+  display: inline-block;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  margin-right: 4px;
+  background: #5894b1;
+}
+.pxKey span:nth-child(2)::before {
+  background: #d88b16;
+}
+.pxKey span:last-child::before {
+  background: #156f5a;
+}
+.pxRow {
+  width: 100%;
+  margin-bottom: 5px;
+  padding: 6px 9px;
+  display: grid;
+  grid-template-columns: 29px 1fr auto 12px;
+  border: 1px solid #d3dedd;
+  color: var(--navy);
+  gap: 4px 9px;
+  background: #fff;
+  border-radius: 11px;
+  text-align: left;
+}
+.pxRow:hover {
+  border-color: var(--px);
+  background: #faf4e7;
+}
+.pxRow .pxBadge {
+  grid-row: 1/3;
+  align-self: center;
+}
+.pxCaret {
+  grid-column: 4;
+  grid-row: 1/3;
+  font-size: 22px;
+  color: var(--px);
+}
+.pxLine,
+.pxLevel {
+  display: grid;
+  gap: 1px;
+}
+.pxLevel {
+  text-align: right;
+}
+.pxLevel b {
+  color: var(--px);
+}
+.pxLine span,
+.pxLevel span,
+.pxDetail {
+  color: #425666;
+  font-size: 12px;
+  font-weight: 600;
+}
+.pxMeter {
+  grid-column: 2/4;
+  display: flex;
+  gap: 2px;
+  height: 4px;
+}
+.pxMeter i {
+  background: #dfe7e8;
+  flex: 1;
+  border-radius: 2px;
+}
+.pxMeter .approach,
+.pxMeter .scan {
+  background: #5894b1;
+}
+.pxMeter .passing {
+  background: #d88b16;
+}
+.pxMeter .aboard {
+  background: var(--px);
+}
+.pxRecord {
+  display: grid;
+  grid-template-columns: 32px 1fr auto;
+  align-items: center;
+  gap: 5px;
+  border-top: 1px solid #092f3c26;
+  font-size: 13px;
+  padding: 6px 0;
+}
+.pxRecord small {
+  font-size: 11px;
+  font-family: Plex, monospace;
+}
+.pxRecord strong {
+  max-width: 105px;
+  font-size: 12px;
+  color: var(--px);
+  text-align: right;
+}
+.pxMissed {
+  background: #ffedbe;
+}
+.pxMissed strong {
+  color: #943919;
+}
+.pxReport {
+  margin: 12px 0;
+}
+.pxReport details {
+  border: 1px solid #ccd8d6;
+  background: white;
+  border-radius: 12px;
+  margin-bottom: 5px;
+  padding: 0 10px;
+}
+.pxReport summary {
+  padding: 7px 0 7px 21px;
+  position: relative;
+  list-style: none;
+  cursor: pointer;
+}
+.pxReport summary::-webkit-details-marker {
+  display: none;
+}
+.pxReport summary::before {
+  content: '+';
+  position: absolute;
+  top: 11px;
+  left: 0;
+  font-weight: 800;
+  color: var(--px);
+}
+.pxReport details[open] summary::before {
+  content: '−';
+}
+.pxDetail {
+  display: block;
+  margin-left: 35px;
+}
+@media (max-height: 500px) {
+  .panel.groups:has(.pxDesk) .scroll {
+    padding: 8px 11px;
+  }
+  .pxStats {
+    font-size: 15px;
+    margin-bottom: 4px;
+  }
+  .pxTip {
+    font-size: 12px;
+    margin-bottom: 5px;
+    padding: 3px 7px;
+  }
+  .pxTip button {
+    min-height: 34px;
+  }
+  .pxAction {
+    padding: 7px;
+  }
+  .pxAction p {
+    margin: 4px 0;
+  }
+  .pxManagers button {
+    min-height: 42px;
+    padding: 4px 2px;
+  }
+}
+@media (max-width: 350px), (max-width: 680px) and (max-height: 500px) {
+  .pxManagers button span,
+  .pxKey {
+    font-size: 11px;
+  }
+  .pxStats,
+  .pxLabel {
+    font-size: 14px;
+  }
+  .pxStats .pxDirect,
+  .pxLabel > span:last-child {
+    font-size: 12px;
+  }
+  .pxRow {
+    gap: 4px 6px;
+  }
+}
+
+@media (max-height: 360px) {
+  .pxDesk:has(.pxAction) {
+    display: flex;
+    flex-direction: column;
+  }
+  .pxDesk .pxAction {
+    order: -1;
+  }
+}
+
+/* Phones around 568 × 320 use a full-width sheet below the countdown. */
+@media (orientation: landscape) and (max-width: 600px) and (min-width: 510px) {
+  .pxManagers:has(button:nth-child(5)) {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+  }
+  .pxManagers:has(button:nth-child(4):last-child) {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+  .pxManagers:has(button:nth-child(5)) button,
+  .pxManagers:has(button:nth-child(5)) button:nth-child(n + 4) {
+    grid-column: span 1;
+  }
+}
+
+.pxAction.pxTransfer {
+  background: #173e70;
+}
+.pxTransfer .pxLabel span:last-child {
+  color: #ffdf8a;
+}
+.pxTransferNote {
+  color: #153a63;
+  background: #e5f1fa;
+  padding: 10px;
+  border-radius: 9px;
+}
+.pxDesk .pxReuse {
+  width:100%; min-height:49px; padding:10px 12px; border-radius:12px;
+  text-align:left; flex-direction:column; align-items:flex-start; gap:5px;
+  background:#0e5359; color:white; margin:6px 0
+}
+.pxDesk .pxReuse small {font-size:12px; line-height:1.35; color:#befff1;white-space:normal}
+.pxDesk .pxReuse:hover {background:#153d55}
+.pxDesk .pxUsed {font-size:13px;color:#30516a}

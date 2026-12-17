@@ -1,0 +1,202 @@
+.surgeCard header,
+.surgeUrgency,
+.surgeResponse,
+.surgeOptions button,
+.surgeJump,
+button.surgeLink {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.55rem;
+}
+.surgeCard header {
+  flex-wrap: wrap;
+  background: #112f47;
+  border-radius: 14px;
+  color: #fff;
+  padding: 0.7em 0.85em;
+  font-size: 15px;
+  font-weight: 800;
+}
+.surgeCard header b {
+  color: #ffd56e;
+}
+.surgeCard h2 {
+  margin: 0.5em 0 0.1em;
+}
+.surgeCard > b {
+  color: #03675e;
+}
+.surgeCard p {
+  margin: 0.45em 0 0.85em;
+}
+.surgeCard time,
+.surgeOptions strong,
+.surgeLink time {
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+.surgeUrgency,
+.surgeResponse {
+  display: block;
+  font-weight: 750;
+  font-size: 14px;
+  background: #ffe6d5;
+  border-inline-start: 4px solid #d04b2a;
+  border-radius: 6px 12px 12px 6px;
+  color: #842e13;
+  padding: 0.6em 0.8em;
+  margin-bottom: 0.65em;
+}
+.surgeResponse {
+  background: #dcf5e7;
+  border-color: #00836a;
+  color: #075747;
+}
+.surgeResponse b {
+  display: block;
+}
+.surgeOptions {
+  display: grid;
+  gap: 0.45rem;
+}
+.surgeOptions button {
+  padding: 0.55em 0.7em;
+  text-align: start;
+  border: 1px solid #c2d5d7;
+  border-radius: 14px;
+  background: #fffeff;
+  box-shadow: 0 3px 0 #d3dcda;
+  color: #122e45;
+  min-height: 52px;
+  font-size: 16px;
+}
+.surgeOptions button:focus-visible,
+.surgeOptions button:hover,
+.surgeOptions button:active {
+  background: #fff4cc;
+  border-color: #e9a300;
+}
+.surgeOptions button:active {
+  transform: translateY(1px);
+}
+.surgeOptions small {
+  display: block;
+  font-size: 13px;
+  color: #465d66;
+  font-weight: 650;
+}
+.surgeOptions strong {
+  border-radius: 10px;
+  padding: 0.45em 0.65em;
+  background: #123751;
+  color: #fff;
+  font-size: 16px;
+}
+.surgeJump {
+  margin-top: 1rem;
+}
+.surgeJump button {
+  min-height: 44px;
+  flex: 1;
+  color: #fff;
+  font-size: 14px;
+  border-radius: 12px;
+  padding: 0.45em;
+  background: #0c665e;
+}
+.surgeJump button + button {
+  background: #e3ecea;
+  color: #13334b;
+}
+button.surgeLink {
+  padding: 0.4em 0.75em;
+  background: #381e1a;
+  color: #fff;
+  border: 1px solid #ff9985;
+  border-radius: 12px;
+  font-size: 14px;
+  min-height: 44px;
+  font-weight: 800;
+}
+button.surgeLink b {
+  border-radius: 8px;
+  min-width: 1.8em;
+  padding: 0.33em;
+  background: #c93923;
+  color: #fff;
+  text-align: center;
+}
+button.surgeLink.resuming {
+  background: #073b39;
+  border-color: #87edd7;
+}
+button.surgeLink.resuming b {
+  background: #87edd7;
+  color: #0a2339;
+}
+.surgeReport {
+  padding: 0.85em 1em;
+  margin: 0.65em 0;
+  background: #e9efed;
+  border-radius: 14px;
+  color: #173346;
+}
+.surgeReport p {
+  margin: 0.65em 0 0;
+  font-size: 14px;
+}
+@media (max-width: 425px), (max-height: 600px) {
+  .surgeCard header,
+  .surgeUrgency {
+    font-size: 13px;
+    padding: 0.5em 0.7em;
+  }
+  .surgeCard h2 {
+    font-size: 21px;
+    margin-top: 0.35em;
+  }
+  .surgeCard p {
+    font-size: 14px;
+    margin: 0.25em 0 0.6em;
+  }
+  .surgeOptions button {
+    font-size: 14px;
+    padding: 0.5em 0.65em;
+  }
+  .surgeOptions small {
+    font-size: 12px;
+  }
+  .surgeJump {
+    margin-top: 0.7em;
+  }
+}
+button.surgeLink.arrivalLink {
+  color: #fff;
+  background: #133850;
+  border-color: #efc259;
+}
+button.surgeLink.arrivalLink b {
+  background: #ffdb78;
+  color: #123751;
+}
+.surgeOptions button:disabled {
+  opacity: 0.65;
+  cursor: default;
+  background: #e5e9ec;
+  box-shadow: none;
+}
+.turnOffer {
+  display: grid;
+  gap: 0.55em;
+  padding: 0.85em;
+  margin: 1em 0;
+  border: 1px solid #97c4b7;
+  border-radius: 16px;
+  background: #e5f3ed;
+  color: #0a4950;
+}
+.turnOffer > small {
+  color: #205052;
+  line-height: 1.35;
+}

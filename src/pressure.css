@@ -1,0 +1,294 @@
+.panel .rideLink {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 9px;
+  width: 100%;
+  min-height: 44px;
+  margin: 6px 0;
+  border-radius: 12px;
+  font-weight: 750;
+  background: #9c341e;
+  color: #fff;
+  padding: 8px 14px;
+}
+.panel .rideLink.callOk {
+  background: #126453;
+}
+.rideLink time {
+  font-variant-numeric: tabular-nums;
+}
+.rideChoices {
+  margin-top: 10px;
+}
+.practiceRow {
+  display: flex;
+  gap: 6px;
+}
+.menu .practiceRow button {
+  font-size: 13px;
+  margin-top: 7px;
+  padding: 5px;
+  gap: 4px;
+  min-height: 40px;
+  white-space: nowrap;
+}
+.gateCalls {
+  position: absolute;
+  top: calc(max(env(safe-area-inset-top), var(--pad)) + 73px);
+  left: max(env(safe-area-inset-left), var(--pad));
+  display: flex;
+  gap: 5px;
+  flex-wrap: wrap;
+  max-width: min(460px, 100vw - 2 * var(--pad));
+  pointer-events: none;
+}
+.gateCalls button {
+  min-height: 44px;
+  padding: 5px 10px 5px 6px;
+  gap: 6px;
+  background: #08253af5;
+  font-weight: 750;
+  font-size: 13px;
+  color: #fff;
+  pointer-events: auto;
+  border: 1px solid #ffc250;
+  border-radius: 13px;
+  box-shadow: 0 3px 12px #07182833;
+}
+.gateCalls button:active {
+  transform: translateY(1px);
+  background: #184262;
+}
+.gateCalls b {
+  border-radius: 8px;
+  padding: 5px 8px;
+  background: #ffd166;
+  color: #0a2339;
+  font-weight: 900;
+}
+.gateCalls .callHot {
+  border-color: #ff7866;
+}
+.gateCalls .callHot b {
+  background: #cc382d;
+  color: white;
+}
+.gateCalls .callOk {
+  border-color: #87edd7;
+}
+.gateCalls .callOk b {
+  background: #87edd7;
+}
+.gateCalls time {
+  font-variant-numeric: tabular-nums;
+}
+@media (max-width: 950px) and (min-width: 601px) {
+  .gateCalls {
+    max-width: calc(100vw - 365px);
+  }
+}
+@media (max-height: 500px), (max-width: 600px) {
+  .gateCalls {
+    top: calc(max(env(safe-area-inset-top), var(--pad)) + 54px);
+    gap: 4px;
+  }
+  .gateCalls button {
+    font-size: 12px;
+    gap: 4px;
+    padding: 4px 7px 4px 4px;
+    min-height: 40px;
+  }
+  .gateCalls b {
+    padding: 4px 6px;
+  }
+}
+@media (max-width: 1040px) {
+  #hud:has(.gateCalls) ~ #notices {
+    top: calc(159px + env(safe-area-inset-top));
+    pointer-events: none;
+  }
+}
+@media (max-width: 600px) {
+  #hud:has(.gateCalls) .ringBell {
+    top: calc(157px + env(safe-area-inset-top));
+  }
+}
+body:has(.panel.groups.international) .intro.transient {
+  display: none;
+}
+.groups:has(.lastWave) .pxDesk > .pxTip {
+  display: none;
+}
+.groups.international .jetAction button.lessonAction .tapCue {
+  display: block;
+  width: 18px;
+  height: 20px;
+  padding: 0;
+}
+.firstRoster {
+  padding: 14px 0 5px;
+}
+.firstRoster > div:first-child {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  margin-bottom: 12px;
+}
+.firstRoster .primary {
+  justify-content: center;
+  gap: 12px;
+}
+.scanLesson {
+  position: absolute;
+  top: calc(max(var(--pad), env(safe-area-inset-top)) + 76px);
+  left: max(var(--pad), env(safe-area-inset-left));
+  background: #062842ef;
+  color: #fff;
+  border-radius: 13px;
+  display: grid;
+  padding: 10px 12px;
+  gap: 4px 12px;
+  font-size: 13px;
+  border: 1px solid #ffcb66;
+  line-height: 1.25;
+  box-shadow: 0 4px 12px #09152522;
+}
+.scanLesson b {
+  display: flex;
+  gap: 6px;
+  color: #ffda87;
+  align-items: center;
+  font-size: 14px;
+}
+.scanLesson .skipRead {
+  grid-column: 2;
+  grid-row: 1/3;
+  align-self: center;
+  min-height: 40px;
+  padding: 4px 9px;
+  background: #ffffff19;
+  color: white;
+  font-size: 12px;
+}
+.scanGood {
+  border-color: #83ebc9;
+}
+.scanGood b {
+  color: #83ebc9;
+}
+.tryLesson.lessonNote > .tapCue,
+.pxTip .tapCue {
+  width: 19px;
+  height: 22px;
+  flex: none;
+  pointer-events: none;
+  vertical-align: middle;
+  margin-right: 4px;
+  transform: rotate(180deg);
+}
+.pxAction .lessonGroup {
+  border-radius: 10px;
+  outline-offset: 2px;
+}
+.arrivalID [data-go='clockIn'] {
+  outline: 2px solid #ffb82d;
+  outline-offset: 2px;
+}
+@media (max-width: 600px), (max-height: 500px) {
+  .scanLesson {
+    top: calc(max(var(--pad), env(safe-area-inset-top)) + 54px);
+    padding: 6px 9px;
+    font-size: 12px;
+  }
+  #hud:has(.scanLesson) ~ #notices {
+    top: calc(135px + env(safe-area-inset-top));
+  }
+}
+.lastWave {
+  background: #0a3450;
+  padding: 10px;
+  border-radius: 15px;
+  color: #fffbef;
+  margin: 7px 0;
+}
+.lastWave header,
+.reserveGrid {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 5px;
+}
+.lastWave header {
+  font-size: 15px;
+}
+.lastWave time {
+  font:
+    600 14px Plex,
+    monospace;
+  color: #ffcf51;
+}
+.reserveGrid {
+  margin: 9px 0 6px;
+  border-radius: 12px;
+}
+.reserveGrid button {
+  flex: 1;
+  flex-direction: column;
+  min-height: 54px;
+  gap: 2px;
+  background: #ffce59;
+  border-radius: 10px;
+  color: #071f36;
+  font-weight: 800;
+  padding: 4px;
+}
+.reserveGrid span {
+  font-size: 12px;
+}
+.reserveGrid button:disabled {
+  background: #355365;
+  color: #fff9;
+}
+.lastWave .standby {
+  min-height: 38px;
+  width: 100%;
+  border: 1px solid #e1ede373;
+  font-size: 13px;
+  font-weight: 700;
+  color: white;
+  background: #123e54;
+}
+.reserveDone,
+.reserveRemark {
+  font-size: 13px;
+  font-weight: 750;
+  padding: 7px 10px;
+  border-radius: 9px;
+  margin: 5px 0;
+  background: #ceefe5;
+  color: #093e3b;
+}
+body:has(.rampTools) .transient.intro {
+  top: calc(max(env(safe-area-inset-top), var(--pad)) + 127px);
+}
+@media (max-width: 600px) {
+  body:has(.rampTools) .transient.intro {
+    top: calc(max(env(safe-area-inset-top), var(--pad)) + 168px);
+  }
+}
+@media (max-height: 440px) {
+  .lastWave {
+    padding: 6px 9px;
+  }
+  .reserveGrid button {
+    min-height: 46px;
+  }
+  .lastWave .tryLesson.lessonNote {
+    margin: 5px 0;
+  }
+  body:has(.rampTools) .transient.intro {
+    top: auto;
+    bottom: 84px;
+  }
+}

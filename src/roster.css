@@ -1,0 +1,248 @@
+/* Match the flight ticket, using mint for the gate handled by another team. */
+.rosterChip {
+  --ticket-offset: 74px;
+  position: absolute;
+  left: max(env(safe-area-inset-left), var(--pad));
+  top: calc(max(env(safe-area-inset-top), var(--pad)) + var(--ticket-offset));
+  padding: 5px 9px 5px 6px;
+  min-height: 44px;
+  gap: 8px;
+  font-size: 13px;
+  font-variant-numeric: tabular-nums;
+  border-radius: 13px;
+  border: 1px solid #95efdc80;
+  background: var(--shade);
+  color: var(--milk);
+  box-shadow: 0 2px 7px #081e3526;
+}
+.rosterChip b,
+.rosterRoute > b {
+  display: grid;
+  place-items: center;
+  background: #83e8cd;
+  color: var(--navy);
+  border-radius: 8px;
+  width: 32px;
+  aspect-ratio: 1;
+  font-size: 16px;
+}
+.rosterChip strong,
+.rosterChip svg {
+  color: #93f4db;
+}
+.rosterChip:hover {
+  background: #123f50;
+}
+@media (min-width: 601px) {
+  #hud:has(.rampTools.exitOnly) .rosterChip {
+    --ticket-offset: 119px;
+  }
+}
+#hud:has(.clue) .rosterChip {
+  --ticket-offset: 155px;
+}
+
+.rosterBoard {
+  display: grid;
+  gap: 10px;
+  color: var(--navy);
+  font-variant-numeric: tabular-nums;
+}
+.rosterHeading,
+.rosterCaption,
+.rosterDetails,
+.rosterNames li {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  justify-content: space-between;
+}
+.rosterHeading h2 {
+  margin: 0;
+  font-size: 23px;
+}
+.rosterHeading > span,
+.rosterNames li > span:last-child {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  color: #465c68;
+  font-weight: 650;
+  font-size: 14px;
+}
+.rosterCard {
+  display: grid;
+  gap: 6px;
+  padding: 12px 14px;
+  background: #e2f3ec;
+  border-radius: 15px;
+  --accent: var(--teal);
+  --track: #c5dfd6;
+}
+.rosterCard.assignedFlight {
+  --accent: var(--gold);
+  --track: #345066;
+  background: #0c2e46;
+  color: var(--milk);
+}
+.rosterCaption {
+  color: var(--accent);
+  text-transform: uppercase;
+  font-size: 11px;
+  letter-spacing: 0.065em;
+  font-weight: 800;
+}
+.rosterCaption b {
+  text-transform: none;
+  letter-spacing: 0;
+  font-size: 13px;
+}
+.rosterRoute {
+  display: grid;
+  align-items: center;
+  gap: 10px;
+  grid-template-columns: auto 1fr auto;
+}
+.rosterRoute > b {
+  width: 43px;
+  font-size: 22px;
+  background: var(--accent);
+  color: white;
+}
+.assignedFlight .rosterRoute > b {
+  color: var(--navy);
+}
+.rosterRoute > div {
+  display: grid;
+}
+.rosterRoute > div:last-child {
+  text-align: right;
+}
+.rosterRoute strong,
+.rosterRoute time {
+  font-size: 19px;
+  font-weight: 800;
+  line-height: 1.18;
+}
+.rosterRoute span {
+  font-size: 12px;
+  font-weight: 600;
+  opacity: 0.88;
+}
+.rosterDetails {
+  font-size: 13px;
+  font-weight: 600;
+}
+.rosterDetails strong {
+  text-align: right;
+}
+.rosterCard meter {
+  width: 100%;
+  height: 5px;
+  background: var(--track);
+  border: 0;
+  border-radius: 5px;
+  appearance: none;
+}
+.rosterCard meter::-webkit-meter-bar {
+  background: var(--track);
+  border: 0;
+}
+.rosterCard meter::-webkit-meter-optimum-value {
+  background: var(--accent);
+}
+.rosterCard meter::-moz-meter-bar {
+  background: var(--accent);
+}
+.rosterActions {
+  display: flex;
+  gap: 8px;
+}
+.rosterActions button {
+  flex: 1;
+  gap: 6px;
+  font-size: 14px;
+  padding: 6px;
+  min-height: 45px;
+  background: var(--teal);
+  color: white;
+  border-radius: 13px;
+}
+.rosterActions button.rosterWatch {
+  background: var(--gold);
+  color: var(--navy);
+}
+.rosterActions button:hover {
+  filter: brightness(1.06);
+}
+.rosterNames summary {
+  padding: 12px 0;
+  color: var(--teal);
+  cursor: pointer;
+  font-weight: 700;
+}
+.rosterNames ul {
+  margin: 0;
+  padding: 0;
+}
+.rosterNames li {
+  padding: 8px 0;
+  border-top: 1px solid #0c2e4620;
+  font-size: 14px;
+}
+.rosterNames li > span.rosterAboard {
+  color: var(--teal);
+}
+
+@media (max-width: 600px), (max-height: 560px) and (orientation: landscape) {
+  .rosterChip {
+    --ticket-offset: 54px;
+    gap: 5px;
+    padding: 4px 6px;
+    font-size: 12px;
+  }
+  .rosterChip b {
+    width: 29px;
+    font-size: 15px;
+  }
+  #hud:has(.clue) .rosterChip {
+    --ticket-offset: 128px;
+  }
+  .rosterBoard {
+    gap: 7px;
+  }
+  .rosterHeading h2 {
+    font-size: 20px;
+  }
+  .rosterCard {
+    padding: 9px 11px;
+    gap: 4px;
+  }
+  .rosterRoute {
+    gap: 7px;
+  }
+  .rosterRoute > b {
+    width: 37px;
+    font-size: 19px;
+  }
+  .rosterRoute strong,
+  .rosterRoute time {
+    font-size: 17px;
+  }
+  .rosterDetails {
+    font-size: 12px;
+  }
+}
+@media (max-width: 600px) {
+  #hud:has(.rosterChip) .tryLesson.inWorld {
+    top: calc(max(env(safe-area-inset-top), var(--pad)) + 110px);
+  }
+  #hud:has(.rosterChip):has(.clue) .tryLesson.inWorld {
+    top: calc(max(env(safe-area-inset-top), var(--pad)) + 181px);
+  }
+}
+@media (max-width: 375px) {
+  .rosterChip span {
+    display: none;
+  }
+}

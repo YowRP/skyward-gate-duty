@@ -1,0 +1,172 @@
+.pxAction.rushFamily {
+  background: #733057;
+}
+.pxAction.rushArrivals {
+  background: #164373;
+}
+.rushTabs,
+.rushNote {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  margin: 3px 0 6px;
+}
+.rushTabs button {
+  flex: 1;
+  min-height: 40px;
+  padding: 5px;
+  color: #772f18;
+  font-size: 13px;
+  border: 1px solid #ecb492;
+  background: #ffecd6;
+  border-radius: 9px;
+}
+.rushTabs button[aria-pressed='true'] {
+  background: #8c391e;
+  color: white;
+  border-color: #8c391e;
+}
+.pxFault:has([data-go='group:repair-mina']) .pxPair {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+.pxFault .pxPair button {
+  min-height: 45px;
+  font-size: 13px;
+}
+.pxFault .pxPair button:disabled {
+  opacity: 0.7;
+}
+.pxFault time,
+.rushNote time {
+  font-variant-numeric: tabular-nums;
+}
+.pxFault .pxLabel span:last-child {
+  color: #ffdf8a;
+}
+.rushNote {
+  flex-wrap: wrap;
+}
+.rushNote span {
+  font-size: 12px;
+  color: #14483f;
+  padding: 5px 8px;
+  border-radius: 7px;
+  background: #d3f0e9;
+}
+.rushReport {
+  padding: 6px 10px;
+  margin: 6px 0;
+  background: #e4f1ed;
+  border-radius: 10px;
+  color: #1b4d47;
+}
+.rushReport p {
+  margin: 2px 0;
+}
+@media (max-height: 415px) {
+  .pxDesk:has(.pxFault) {
+    display: flex;
+    flex-direction: column;
+  }
+  .pxDesk .rushTabs {
+    order: -3;
+    margin-top: 0;
+  }
+  .pxDesk .pxFault {
+    order: -2;
+  }
+  .panel.groups .jetAction {
+    margin-bottom: 5px;
+  }
+  .rushTabs button {
+    min-height: 37px;
+  }
+}
+
+.pxFeedback {
+  background: #d9f5e8;
+  display: flex;
+  gap: 6px;
+  padding: 4px 8px;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 6px;
+  border-radius: 9px;
+}
+.pxResult,
+.pxReason {
+  display: block;
+}
+.pxResult {
+  color: #06573f;
+  font-size: 13px;
+}
+.pxReason {
+  color: #61400b;
+}
+.pxTip > span:has(.tapCue) {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  align-items: center;
+}
+.pxTip .tapCue {
+  grid-row: 1 / span 2;
+}
+.pxTip .pxResult,
+.pxTip .pxReason {
+  grid-column: 2;
+}
+.pxFeedback button {
+  flex-shrink: 0;
+}
+.pxAction .pxTipLink {
+  margin-bottom: 5px;
+}
+.pxAction .pxFeedback button {
+  margin-bottom: 0;
+}
+.pxTip button {
+  color: #5e3d0a;
+}
+
+/* Keep both the rationale and the actual choices above the fold. The
+   flight shortcuts stay directly below them on short landscape phones. */
+@media (max-height: 425px) {
+  .panel.groups.international:has(.pxAction) .scroll {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .panel.groups.international .pxDesk:has(.pxAction) {
+    display: contents;
+  }
+  .panel.groups.international .pxDesk .pxAction {
+    order: -2;
+  }
+  .panel.groups.international .rushTabs {
+    order: -3;
+  }
+  .panel.groups.international .jetAction {
+    order: -1;
+  }
+  .pxAction .pxTip,
+  .pxAction .pxFeedback {
+    padding: 3px 6px;
+  }
+  .pxAction .pxResult {
+    font-size: 12px;
+  }
+  .pxAction .pxTip button,
+  .pxAction .pxTipLink {
+    min-height: 34px;
+  }
+  .pxAction .pxBadge {
+    width: 23px;
+    height: 23px;
+    font-size: 14px;
+  }
+}
+@media (orientation: landscape) and (max-width: 600px) and (max-height: 360px) {
+  .veil:not(.center) .panel.groups.international:has(.pxAction) {
+    max-height: calc(100dvh - 62px - env(safe-area-inset-top));
+  }
+}

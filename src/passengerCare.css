@@ -1,0 +1,141 @@
+.careRequest {
+  padding: 12px 14px;
+  background: #102f49;
+  color: #fff8e6;
+  border-radius: 15px;
+  margin: 8px 0;
+}
+.careRequest > b {
+  color: #ffda85;
+  font-size: 13px;
+}
+.careRequest > p {
+  color: inherit;
+  font-size: 16px;
+  margin: 5px 0 0;
+  line-height: 1.35;
+}
+.careRecord,
+.careOutcome {
+  font-weight: 700;
+  color: #34546b;
+  font-size: 14px;
+  margin: 9px 0;
+}
+.careChoices {
+  display: grid;
+  gap: 7px;
+  margin: 11px 0;
+  border-radius: 12px;
+}
+.careChoices > button {
+  min-height: 46px;
+  padding: 8px;
+  border-radius: 11px;
+  background: #fffdf7;
+  box-shadow: 0 2px 0 #dacdb6;
+  border: 1px solid #d4c6ac;
+  color: #113853;
+  font-size: 15px;
+}
+.careChoices > button:hover,
+.careChoices > button:focus-visible {
+  background: #fcdf95;
+}
+.careChoices > button.careRetry {
+  border-color: #b15047;
+  color: #a13e2e;
+}
+details.carePost {
+  background: #fff5dc;
+  text-align: left;
+  border: 1px solid #dfc293;
+  border-radius: 11px;
+  margin: 9px 0;
+  padding: 0 12px;
+}
+.flightMemory > details.carePost {
+  grid-row: auto;
+  margin: 3px 10px 10px;
+}
+.flightMemory > .carePost > summary {
+  max-width: none;
+}
+details.carePost > summary {
+  color: #124456;
+  display: flex;
+  align-items: center;
+  padding: 6px 0;
+  gap: 11px;
+  min-height: 48px;
+  font-weight: 800;
+  font-size: 14px;
+  cursor: pointer;
+}
+details.carePost > summary::-webkit-details-marker {
+  display: none;
+}
+.careStamp {
+  width: 36px;
+  height: 36px;
+  flex: none;
+  transform: rotate(-6deg);
+}
+.carePost i {
+  margin-left: auto;
+  color: inherit;
+  font-style: normal;
+  font-size: 18px;
+}
+.carePost[open] i {
+  transform: rotate(180deg);
+}
+.carePost blockquote {
+  border-top: 1px dashed #d5bd95;
+  color: #223447;
+  font-size: 15px;
+  line-height: 1.5;
+  margin: 0;
+  padding: 10px 4px;
+}
+.carePost blockquote b {
+  display: block;
+  color: #166452;
+  text-align: right;
+  font-style: italic;
+}
+@media (max-height: 520px) and (orientation: landscape) {
+  .careChoices {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 5px;
+    margin: 5px 0;
+  }
+  .careChoices > button {
+    font-size: 13px;
+    min-height: 44px;
+    padding: 5px;
+  }
+  .careRequest {
+    padding: 6px 9px;
+    margin: 4px 0;
+  }
+  .careRequest > p {
+    font-size: 14px;
+    margin-top: 2px;
+  }
+  .careRecord {
+    font-size: 13px;
+    margin: 4px 0;
+  }
+}
+.careGift {
+  display: inline-block;
+  margin-top: 5px;
+  background: #143d50;
+  color: #ffdb88;
+  font-weight: 750;
+  border: 2px dashed #efcb85;
+  border-radius: 9px;
+  font-size: 13px;
+  padding: 5px 10px;
+}

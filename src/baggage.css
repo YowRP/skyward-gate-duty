@@ -1,0 +1,170 @@
+.bagRecord,
+.bagTicket {
+  margin: 12px 0;
+  background: #e7eeec;
+  border: 1px solid #cadcd6;
+  color: #10374b;
+  border-radius: 14px;
+  overflow: hidden;
+  text-align: left;
+  font-size: 14px;
+}
+.bagRecord.reconciled {
+  background: #dff4eb;
+  color: #075b4c;
+}
+.bagRecord summary {
+  cursor: pointer;
+  min-height: 46px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 9px 13px;
+  justify-content: space-between;
+  font-weight: 800;
+}
+.bagRecord summary::-webkit-details-marker {
+  display: none;
+}
+.bagRecord summary em {
+  white-space: nowrap;
+  font-style: normal;
+  font-size: 13px;
+}
+.bagRecord summary em::after {
+  content: ' ＋';
+}
+.bagRecord[open] summary em::after {
+  content: ' −';
+}
+.tagList {
+  padding: 11px 13px;
+  background: #fffaf1;
+  overflow: auto;
+  max-height: min(32dvh, 300px);
+  overscroll-behavior: contain;
+  color: #12384c;
+}
+.tagList article {
+  padding: 8px 0;
+  border-top: 1px solid #ddded4;
+  margin-top: 7px;
+}
+.tagList header,
+.bagMark {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+.tagList header strong {
+  color: #96362d;
+  font-size: 12px;
+}
+.bagTicket {
+  padding: 10px 13px;
+}
+.bagMark {
+  font-size: 13px;
+  padding-top: 3px;
+  color: #375565;
+}
+.bagMark code {
+  letter-spacing: 0.03em;
+  font:
+    500 12px Mono,
+    monospace;
+}
+.bagMark em {
+  font-style: normal;
+}
+.bagMark.cart,
+.bagMark.intercepted {
+  color: #006557;
+  font-weight: 800;
+}
+.bagMark.retrieving {
+  color: #9a3f12;
+  font-weight: 800;
+}
+.bagNote {
+  margin: 0 0 10px;
+  font-size: 13px;
+  font-weight: 600;
+}
+.bagQty {
+  display: flex;
+  align-items: center;
+  gap: 3px;
+  margin-left: auto;
+  font-size: 12px;
+  font-weight: 800;
+  color: #075b4c;
+}
+.guide .bagLive {
+  background: #08263df7;
+  border: 1px solid #f9ca72;
+  box-shadow: 0 4px 16px #0a233133;
+}
+.guide .bagLive b {
+  font-size: clamp(13px, 3.35vw, 17px);
+  color: #ffe194;
+}
+.guide .bagLive small {
+  color: #fffaf1;
+}
+@media (max-width: 540px) {
+  .bagRecord summary,
+  .tagList,
+  .bagTicket {
+    padding: 9px 10px;
+    font-size: 13px;
+  }
+  .manifestList div {
+    gap: 3px;
+  }
+  .guide .bagLive {
+    padding: 9px 12px;
+  }
+}
+.bagLive .bagPhase {
+  flex-shrink: 0;
+  margin-left: 6px;
+  font-size: 12px;
+  font-weight: 800;
+  color: #8defcf;
+}
+.bagLive > div {
+  flex-wrap: wrap;
+}
+.rampBrief {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 4px 12px;
+  background: #08263df2;
+  color: white;
+  font-size: 14px;
+  border: 1px solid #ffd47c;
+  border-radius: 14px;
+  padding: 10px 14px;
+  max-width: min(440px, calc(100vw - 2 * var(--pad)));
+}
+.rampBrief b {
+  color: #ffe09a;
+}
+.rampBrief span {
+  font-weight: 700;
+}
+@media (max-width: 440px) {
+  .rampBrief {
+    font-size: 13px;
+    padding: 8px 10px;
+  }
+  .menu .practiceRow button {
+    min-width: 0;
+    font-size: 12px;
+  }
+}

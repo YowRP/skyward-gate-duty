@@ -1,0 +1,53 @@
+.staffSchedule {
+  margin: 0.6rem 0 0.45rem;
+  color: #132f43;
+  border: 1px solid #c7dfd7;
+  background: #eef6f2;
+  border-radius: 14px;
+  overflow: hidden;
+  font-size: 14px;
+}
+.staffSchedule summary {
+  cursor: pointer;
+  color: #125c5e;
+  background: #dcefe9;
+  font-weight: 800;
+  min-height: 44px;
+  padding: 12px 14px;
+}
+.staffSchedule summary:focus-visible {
+  outline: 3px solid #e99b27;
+  outline-offset: -3px;
+}
+.staffSchedule .staffStep {
+  display: grid;
+  grid-template-columns: minmax(61px, 28%) 1fr;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 12px;
+  line-height: 1.32;
+  overflow-wrap: anywhere;
+  border-bottom: 1px solid #d4e6df;
+}
+.staffSchedule time {
+  color: #186766;
+  font-variant-numeric: tabular-nums;
+  font-size: 13px;
+  font-weight: 800;
+}
+.staffSchedule h4 {
+  color: #07505a;
+  font-weight: 800;
+  margin: 12px 12px 5px;
+}
+.staffSchedule p {
+  font-size: 14px;
+  line-height: 1.5;
+  margin: 6px 12px 12px;
+}
+.staffSchedule .staffStep small {
+  display: block;
+  font-size: 12px;
+  margin: 2px 0;
+  color: #456175;
+}

@@ -1,0 +1,78 @@
+.caseTools,
+.casePlan {
+  display: grid;
+  gap: 8px;
+  margin: 9px 0;
+  color: #173c4a;
+  font-size: 14px;
+  line-height: 1.38;
+}
+.caseButtons,
+.casePlan > div {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 6px;
+}
+.caseButtons button,
+.caseNoPhone,
+.caseHold button {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  background: #deefec;
+  color: #11564f;
+  font-size: 14px;
+  padding: 8px 6px;
+  border-radius: 10px;
+  min-height: 44px;
+  border: 1px solid #c4dbd4;
+  line-height: 1.22;
+}
+.caseButtons button:enabled:hover {
+  background: #bfe2dc;
+}
+.caseNoPhone,
+.caseHold button {
+  color: #802c14;
+  background: #ffe5ce;
+  border-color: #edb590;
+}
+.caseHold button {
+  width: 100%;
+  margin: 0 0 4px;
+}
+.caseTools small,
+.casePlan small {
+  display: block;
+  font-size: 13px;
+  line-height: 1.38;
+  text-transform: none;
+  letter-spacing: normal;
+  color: #345360;
+}
+.casePlan {
+  padding: 11px 13px;
+  background: #edf3ed;
+  border: 1px solid #d2e1db;
+  border-radius: 13px;
+}
+.casePlan summary {
+  cursor: pointer;
+  font-weight: 700;
+  min-height: 26px;
+}
+.casePlan > div span {
+  display: flex;
+  justify-content: space-between;
+  gap: 4px;
+}
+.casePlan strong {
+  color: #0b6457;
+}
+details.casePlan {
+  display: block;
+}
+details.casePlan small {
+  margin-top: 6px;
+}

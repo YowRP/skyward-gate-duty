@@ -1,0 +1,308 @@
+/* Shared teaching cues live inside the same flow as the action. A pointer
+   always hits the real button or summary. Decision groups get one frame. */
+.panel.guidedSheet.guided .primary:not(:disabled):not(.lessonAction) {
+  animation: none;
+  outline: none;
+}
+button.lessonAction,
+summary.lessonAction {
+  outline: 2px solid #f3ac25;
+  outline-offset: 2px;
+}
+button.lessonAction .tapCue,
+summary.lessonAction .tapCue {
+  pointer-events: none;
+}
+button.lessonAction:not(.cta) .tapCue {
+  width: 22px;
+  height: 25px;
+}
+.rosterChip.lessonAction .tapCue,
+.camButton.lessonAction .tapCue,
+.workHUD .lessonAction .tapCue {
+  width: 16px;
+  height: 20px;
+}
+.lessonGroup {
+  outline: 2px solid #d69124;
+  outline-offset: 2px;
+}
+.lessonGroup:is(.routeCards, .papers) {
+  border-radius: 12px;
+}
+.tryLesson.lessonNote {
+  background: #e1f1e8;
+  color: #124741;
+  box-shadow: inset 3px 0 0 #188673;
+  font-size: 14px;
+  margin: 6px 0 10px;
+  gap: 5px;
+  padding: 5px 6px 5px 11px;
+  text-align: left;
+}
+.tryLesson.lessonNote > span {
+  flex: 1;
+  min-width: 0;
+  line-height: 1.25;
+}
+.tryLesson.lessonNote button {
+  min-width: 40px;
+  min-height: 40px;
+  padding: 5px 8px;
+  border-radius: 9px;
+}
+.tryLesson.lessonNote button:hover {
+  background: #14534328;
+}
+.tryLesson.lessonNote .lessonListen {
+  padding: 4px;
+}
+.tryLesson.lessonNote .lessonListen svg {
+  pointer-events: none;
+}
+.rosterBoard .tryLesson.lessonNote {
+  margin: 0;
+}
+.guide .tryLesson.lessonNote {
+  background: #102e47f5;
+  box-shadow: inset 3px 0 0 var(--gold);
+  color: var(--milk);
+  margin: 0 0 7px;
+}
+.guide .lessonNote .lessonDismiss {
+  background: #ffffff21;
+}
+.guide .lessonNote .lessonDismiss:hover {
+  background: #ffffff42;
+}
+.guide > .lessonDismiss {
+  min-height: 38px;
+  margin: 0 0 7px auto;
+  display: flex;
+  color: white;
+  border-radius: 12px;
+  background: #0f3049ec;
+  padding: 5px 11px;
+  font-size: 12px;
+}
+.guide .tryLesson.lessonInline {
+  display: block;
+  background: none;
+  font-size: 13px;
+  line-height: 1.25;
+  color: #e4f7f5;
+  margin: 0;
+  padding: 0;
+  font-weight: 550;
+}
+.guide .cta.lessonAction b {
+  margin: 0 0 3px;
+  font-size: 17px;
+}
+.guide .cta.lessonAction span {
+  display: flex;
+  flex-direction: column-reverse;
+}
+.guide .cta.optionalAction {
+  min-height: 42px;
+  padding-block: 5px;
+}
+.guide .cta.optionalAction small,
+.guide .cta.optionalAction .avatar {
+  display: none;
+}
+.guide .cta.optionalAction b {
+  margin: 0;
+  font-size: 14px;
+}
+.guide .cta.optionalAction svg {
+  width: 28px;
+  height: 28px;
+  padding: 5px;
+}
+.guide .cta.optionalAction::after {
+  content: '→';
+  font-size: 18px;
+  color: var(--gold);
+}
+.lessonRoster {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 4px 9px;
+  margin: 6px 0 10px;
+  border-radius: 12px;
+  padding: 8px;
+  background: #efece1;
+}
+.lessonRoster span {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 13px;
+  font-weight: 600;
+}
+.lessonRoster b {
+  color: var(--milk);
+  font-variant-numeric: tabular-nums;
+  text-align: center;
+  width: 31px;
+  flex: none;
+  font-size: 12px;
+  border-radius: 5px;
+  padding: 2px;
+  background: #13344c;
+}
+@media (max-height: 540px), (max-width: 410px) {
+  .tryLesson.lessonNote {
+    padding: 4px 5px 4px 10px;
+    font-size: 12px;
+    margin: 4px 0 7px;
+  }
+  .tryLesson.lessonNote button {
+    padding: 3px 6px;
+  }
+  .guide .tryLesson.lessonInline {
+    font-size: 12px;
+  }
+  .guide .cta.lessonAction b {
+    font-size: 15px;
+  }
+  .lessonRoster {
+    gap: 3px 6px;
+    padding: 6px;
+  }
+  .lessonRoster span {
+    font-size: 12px;
+    gap: 5px;
+  }
+}
+@media (max-height: 540px) and (orientation: landscape) {
+  .desk:has(.lessonRoster) .flightline {
+    padding-bottom: 2px;
+    margin-bottom: 3px;
+  }
+  .desk:has(.lessonRoster) .tabs {
+    padding: 1px;
+    margin: 3px 0;
+  }
+  .desk:has(.lessonRoster) .tabs button {
+    min-height: 30px;
+    padding-block: 3px;
+  }
+  .desk:has(.lessonRoster) .primary {
+    margin: 2px 0 7px;
+    min-height: 44px;
+    padding-block: 6px;
+  }
+  .desk:has(.lessonRoster) .scroll {
+    padding: 7px 13px;
+  }
+  .lessonRoster {
+    margin: 3px 0;
+    gap: 2px 6px;
+  }
+  .lessonRoster b {
+    padding: 0;
+  }
+  .guide .lessonDismiss {
+    min-height: 35px;
+  }
+  .guide .cta.lessonAction {
+    padding: 6px 9px 10px;
+  }
+  .guide .cta.lessonAction .avatar {
+    width: 30px;
+    height: 30px;
+  }
+  .guide .cta.lessonAction .tapCue {
+    width: 31px;
+    height: 31px;
+    padding: 4px;
+  }
+  .guide .cta.lessonAction b {
+    font-size: 14px;
+  }
+  .guide .cta.lessonAction .lessonInline {
+    font-size: 12px;
+  }
+  .seatmap.lessonGroup {
+    padding: 8px 12px;
+  }
+  .seats:has(.lessonGroup) .scroll {
+    padding-top: 6px;
+  }
+  .seats:has(.lessonGroup) h2 {
+    font-size: 16px;
+    margin-bottom: 3px;
+  }
+  .seatmap.lessonGroup button.filled {
+    min-height: 20px;
+    padding: 1px;
+  }
+  .seatmap.lessonGroup button:is(.assigned, .free) {
+    min-height: 39px;
+  }
+  .manifestList:has(~ .lessonNote) {
+    padding: 6px;
+    gap: 2px 6px;
+    margin: 6px 0;
+  }
+  .manifestList:has(~ .lessonNote) b {
+    padding-block: 1px;
+  }
+}
+@media (max-width: 600px) {
+  .guide .tryLesson.lessonNote {
+    max-width: 100%;
+  }
+  /* On phones the camera row sits above the main action. Reserve the
+     extra line occupied by Skip so its tap area stays fully clear. */
+  #hud:has(.guide .lessonDismiss) .rampTools {
+    bottom: calc(207px + env(safe-area-inset-bottom));
+  }
+}
+.lessonGroup:is(.caseButtons, .lessonTerms, .caseHold) {
+  border-radius: 11px;
+}
+.caseTools .lessonNote {
+  margin: 0;
+}
+.officeTabs [data-go='account:works'].lessonAction {
+  gap: 4px;
+}
+.officeTabs [data-go='account:works'].lessonAction .tapCue {
+  width: 16px;
+  height: 19px;
+}
+@media (max-width: 410px) {
+  .officeTabs [data-go='account:works'].lessonAction {
+    padding-inline: 3px;
+  }
+}
+.lookoutFoot .lessonNote {
+  max-width: min(92vw, 370px);
+  font-size: 13px;
+  margin: 0;
+  line-height: 1.25;
+  font-weight: 700;
+  flex-wrap: nowrap;
+}
+.lookoutFoot .lessonGroup {
+  border-radius: 12px;
+}
+@media (max-height: 490px) {
+  .lookoutFoot .lessonNote {
+    position: absolute;
+    bottom: 0;
+    right: calc(100% + 10px);
+    max-width: calc(45vw - 120px);
+    min-width: 155px;
+    font-size: 12px;
+    display: block;
+    padding: 7px;
+  }
+  .lookoutFoot .lessonNote button {
+    min-height: 31px;
+    margin-top: 4px;
+  }
+}
